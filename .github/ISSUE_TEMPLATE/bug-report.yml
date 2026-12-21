@@ -11,8 +11,9 @@ body:
         A way the kit could leak a key or the content of a `hidden/` folder, or write outside its
         folders, is a security problem. Do not report it here: see `SECURITY.md`.
 
-        So far the check has been run only on Windows with Node 22 (README, "Limits and known
-        problems"). A failure on another system is a finding worth reporting.
+        So far the check has passed on Windows by hand with Node 22, and on GitHub's Linux, Windows
+        and macOS machines with Node 18 and 22 (README, "Limits and known problems"). A failure
+        on another system is a finding worth reporting.
   - type: textarea
     id: ran
     attributes:

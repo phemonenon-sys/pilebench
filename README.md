@@ -250,10 +250,10 @@ It does not show the following, and the table above should not be quoted without
 
 ## Try it in a minute
 
-You need Node.js, a free program that runs the kit's code. If it is not on your computer, install
-it from [nodejs.org](https://nodejs.org) first. Version 22 was used. The tools are written for
-version 18 or later, but 18 has not been tried. The kit itself installs nothing. The commands in
-this section need no account and no key, and they send nothing over the internet.
+You need Node.js, a free program that runs the kit's code. If it is not on your computer, install it
+from [nodejs.org](https://nodejs.org) first. Version 22 was used. The tools are written for version
+18 or later; the check has also passed on GitHub with Node 18. The kit itself installs nothing. The
+commands in this section need no account and no key, and they send nothing over the internet.
 
 Download the repository and unpack it, or clone it with Git. Then open a terminal in its folder.
 On Windows, open the folder in File Explorer, type `cmd` in the address bar and press Enter. On a
@@ -550,8 +550,10 @@ The limits of the results are listed under
 [What this shows, and what it does not](#what-this-shows-and-what-it-does-not), and the limits of
 the check under [Check it yourself](#check-it-yourself). These are the others.
 
-- Checked on Windows 11 with Node 22 only. Linux, macOS and Node 18 are expected to work and have
-  not been tried. The workflow in `.github/workflows/` had not run when this was written.
+- Checked by hand on Windows 11 with Node 22. The workflow in `.github/workflows/` first ran on
+  21 December 2026: `node tools/check.js` passed on GitHub's Linux, Windows and macOS machines
+  with Node 18.20.8 and 22.24.0, six jobs out of six. Other systems and versions have not been
+  tried.
 - The answer keys are public. A score on these seven sets counts only for a method that could not
   have read this repository. For a fresh test, generate a set from a new seed.
 - The five harness files are frozen, so known flaws in them are documented, not fixed:

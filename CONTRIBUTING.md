@@ -11,10 +11,11 @@ node tools/check.js
 
 Near the end it prints a line that begins "all 9 steps hold", and its exit code is 0. After that
 line it prints the time it took and a list of what the check cannot show. It calls no model and
-needs no key. It was written for Node 18 or later, with no packages. So far it has been run only
-on Windows with Node 22; each of the runs made while these pages were written took under a
-minute. The workflow `.github/workflows/check.yml` runs the same command on every push and pull
-request; it had not run when the repository was first published.
+needs no key. It was written for Node 18 or later, with no packages. By hand it has been run on
+Windows with Node 22; each of the runs made while these pages were written took under a minute.
+The workflow `.github/workflows/check.yml` runs the same command on every push and pull request,
+on Linux, Windows and macOS with Node 18 and 22. Its first run, on 21 December 2026, passed on
+all six.
 
 ## Three rules
 
