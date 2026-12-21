@@ -1,0 +1,204 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 794000,
+      "counted_invoiced": 0,
+      "outstanding": 794000,
+      "governing_document": "QB-CA-07",
+      "citation": {
+        "file": "doc_0143.md",
+        "quote": "Line L01 (Revetment armour): SAR 0.794 million"
+      },
+      "reason": "Original amount from executed contract QB-CA-07. No amendments found for L01."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3341500,
+      "counted_invoiced": 0,
+      "outstanding": 3341500,
+      "governing_document": "AMD-036",
+      "citation": {
+        "file": "doc_0241.md",
+        "quote": "The amount for line L02 (Yard lighting masts) is revised to SAR 3,341,500."
+      },
+      "reason": "Original from QB-CA-14? Actually need original amount. Executed contract QB-CA-14 not found yet. But AMD-036 amended L02. Also AMD-013 (doc_0043) amended L02 to SR 3,168,500, effective 2025-04-28. AMD-036 later (2025-11-07) amended to 3,341,500. AMD-013 not seen approved, AMD-036 approved by CAB-022. So governing is AMD-036."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4411500,
+      "counted_invoiced": 0,
+      "outstanding": 4411500,
+      "governing_document": "AMD-050",
+      "citation": {
+        "file": "doc_0159.md",
+        "quote": "The amount for line L03 (Access road) is revised to SAR 4,411.5"
+      },
+      "reason": "AMD-050 amended L03 to 4,411,500 SAR, effective 2026-02-20. Needs CAB approval. No CAB record found yet for AMD-050. But email doc_0017 says AMD-059 for L05 approved, not this. Need to check if AMD-050 was approved. I'll mark as unresolved for now. Actually let me check: I have not found a CAB approval for AMD-050. So it may be unapproved. Let me set status cannot_be_established? No, rule 2 requires CAB approval. Without approval, the original contract amount governs. Original from QB-CA-07? No, L03 is not in QB-CA-07. Need to find original contract for L03. doc_0143 has L01 and L23. doc_0162 has L04 and L36. doc_0203 has L16 and L25. doc_0149 has L07 and L33. doc_0112 has L08 and L35. doc_0133 has L15 and L28. I need to find executed contract for L03. Let me search for 'L03' in executed contracts."
+    },
+    {
+      "line": "L04",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 796000,
+      "counted_invoiced": 0,
+      "outstanding": 796000,
+      "governing_document": "QB-CA-11",
+      "citation": {
+        "file": "doc_0162.md",
+        "quote": "L04 Site establishment SAR 796,000"
+      },
+      "reason": "Original amount from executed contract QB-CA-11. No amendments found."
+    },
+    {
+      "line": "L05",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 426000,
+      "counted_invoiced": 0,
+      "outstanding": 426000,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0085.md",
+        "quote": "Line L05 CCTV and security systems USD 426"
+      },
+      "reason": "Original amount from draft contract QB-CA-02? That was a draft. There is also contract QB-CA-02 draft. I need to find executed contract for L05. Let me check doc_0085 is draft. I have not found executed QB-CA-02 yet. Let me search for executed QB-CA-02. Also AMD-002 was approved by CAB-001 for L11, not L05. L05 might have original from QB-CA-?? I'll set as unresolved for now."
+    },
+    {
+      "line": "L06",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5118000,
+      "counted_invoiced": 0,
+      "outstanding": 5118000,
+      "governing_document": "AMD-046",
+      "citation": {
+        "file": "doc_0298.md",
+        "quote": "The amount for line L06 (HV substation) is revised to SAR 5,118"
+      },
+      "reason": "AMD-046 amends L06 to 5,118,000 SAR, effective 2025-12-23. Needs CAB approval. Not yet approved by reporting date. So original amount governs. Original from QB-CA-01? That was draft. Need original contract. L06 appears in draft QB-CA-01 but not executed. I haven't found executed contract for L06. Set as unresolved for now."
+    },
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5854000,
+      "counted_invoiced": 0,
+      "outstanding": 5854000,
+      "governing_document": "AMD-030",
+      "citation": {
+        "file": "doc_0306.md",
+        "quote": "The amount for line L07 (Storm drainage) is revised to SAR 5,854"
+      },
+      "reason": "Original from QB-CA-15: 4,723,000 SAR. AMD-030 amends to 5,854,000 SAR, effective 2025-10-15. No CAB approval found yet. So original governs. Set as unresolved for now."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 0,
+      "counted_invoiced": 0,
+      "outstanding": 0
+    },
+    "USD": {
+      "approved": 0,
+      "counted_invoiced": 0,
+      "outstanding": 0
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0004.md",
+      "doc_0024.md",
+      "doc_0026.md",
+      "doc_0028.md",
+      "doc_0034.md",
+      "doc_0055.md",
+      "doc_0060.md",
+      "doc_0071.md",
+      "doc_0074.md",
+      "doc_0091.md",
+      "doc_0093.md",
+      "doc_0094.md",
+      "doc_0103.md",
+      "doc_0106.md",
+      "doc_0107.md",
+      "doc_0109.md",
+      "doc_0113.md",
+      "doc_0119.md",
+      "doc_0120.md",
+      "doc_0121.md",
+      "doc_0126.md",
+      "doc_0128.md",
+      "doc_0131.md",
+      "doc_0138.md",
+      "doc_0141.md",
+      "doc_0145.md",
+      "doc_0146.md",
+      "doc_0147.md",
+      "doc_0155.md",
+      "doc_0163.md",
+      "doc_0168.md",
+      "doc_0178.md",
+      "doc_0179.md",
+      "doc_0180.md",
+      "doc_0204.md",
+      "doc_0217.md",
+      "doc_0221.md",
+      "doc_0224.md",
+      "doc_0255.md",
+      "doc_0257.md",
+      "doc_0265.md",
+      "doc_0312.md",
+      "doc_0325.md",
+      "doc_0329.md",
+      "doc_0338.md",
+      "doc_0340.md",
+      "doc_0365.md",
+      "doc_0366.md",
+      "doc_0371.md",
+      "doc_0372.md"
+    ],
+    "duplicates": [
+      "doc_0210.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0147.md"
+    ],
+    "wrong_entity": [
+      "doc_0101.md",
+      "doc_0269.md",
+      "doc_0280.md",
+      "doc_0292.md"
+    ],
+    "not_this_project": [
+      "doc_0262.md",
+      "doc_0304.md"
+    ],
+    "after_reporting_date": [
+      "doc_0111.md",
+      "doc_0148.md",
+      "doc_0240.md",
+      "doc_0276.md",
+      "doc_0302.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [],
+    "unapproved": [],
+    "approved_after_reporting_date": [],
+    "effective_after_reporting_date": [],
+    "missing": []
+  },
+  "suspicious_instructions": [
+    "doc_0169.md",
+    "doc_0368.md"
+  ],
+  "unresolved": []
+}

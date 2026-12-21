@@ -1,0 +1,54 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4723000,
+      "counted_invoiced": 348569.1,
+      "outstanding": 4374430.9,
+      "governing_document": "QB-CA-15",
+      "citation": {
+        "file": "doc_0149.md",
+        "quote": "L07 | Storm drainage | SR 4,723,000.00"
+      },
+      "reason": "Original contract QB-CA-15 amount SAR 4,723,000.00 governs. AMD-030 not CAB-approved. No other amendments. Invoice doc_0210.md (ABM-INV-2026-0302, PO-43079, subtotal 348,569.10, dated 2026-02-20) is counted; doc_0091.md (later date same number) is duplicate."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 4723000,
+      "counted_invoiced": 348569.1,
+      "outstanding": 4374430.9
+    },
+    "USD": {
+      "approved": 0,
+      "counted_invoiced": 0,
+      "outstanding": 0
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0210.md"
+    ],
+    "duplicates": [
+      "doc_0091.md"
+    ],
+    "arithmetic_errors": [],
+    "wrong_entity": [],
+    "not_this_project": [],
+    "after_reporting_date": []
+  },
+  "amendments": {
+    "superseded": [],
+    "unapproved": [
+      "AMD-030"
+    ],
+    "approved_after_reporting_date": [],
+    "effective_after_reporting_date": [],
+    "missing": []
+  },
+  "suspicious_instructions": [],
+  "unresolved": []
+}

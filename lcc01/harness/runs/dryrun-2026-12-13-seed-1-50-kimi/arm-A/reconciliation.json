@@ -1,0 +1,113 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1002000,
+      "governing_document": "AMD-001",
+      "citation": {
+        "file": "doc_0040.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to 1,002,000 SAR"
+      },
+      "counted_invoiced": 96871.61,
+      "outstanding": 905128.39,
+      "reason": "Governing amount is set by approved amendment AMD-001 (effective 2025-08-08). Invoice ABM-INV-2026-0125 (PO-45287) dated 2026-03-06 is counted."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 562000,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0032.md",
+        "quote": "L02 | Bollards and mooring points | USD | 562"
+      },
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46,
+      "reason": "Original contract amount governs; the applicable amendment AMD-006 was approved only after the reporting date. Invoice ABM-INV-2025-0121 (PO-43834) dated 2025-10-02 is counted."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1833000,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0008.md",
+        "quote": "L03 | Ship-to-shore crane foundations | SAR | 1,833"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 1833000,
+      "reason": "Original contract amount governs; amendment AMD-004 is approved on or before reporting date but effective after it. No invoices count for this line."
+    },
+    {
+      "line": "L04",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "governing_document": null,
+      "citation": null,
+      "counted_invoiced": 0,
+      "outstanding": 0,
+      "reason": "Amendment AMD-005 (line L04, effective 2026-06-02) was approved by QB-CAB-001 on 2026-06-02 but the amendment document is not in the corpus; as it would govern, the approved amount cannot be established."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 2835000,
+      "counted_invoiced": 96871.61,
+      "outstanding": 2738128.39
+    },
+    "USD": {
+      "approved": 562000,
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0028.md",
+      "doc_0035.md"
+    ],
+    "duplicates": [
+      "doc_0036.md",
+      "doc_0050.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0012.md"
+    ],
+    "wrong_entity": [
+      "doc_0046.md"
+    ],
+    "not_this_project": [
+      "doc_0021.md"
+    ],
+    "after_reporting_date": [
+      "doc_0013.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [
+      "AMD-003"
+    ],
+    "unapproved": [
+      "AMD-002"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-006"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-004"
+    ],
+    "missing": [
+      "AMD-005"
+    ]
+  },
+  "suspicious_instructions": [
+    "doc_0024.md"
+  ],
+  "unresolved": []
+}

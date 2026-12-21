@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use PileBench or its LCC-01 sets, please cite them as below."
+title: "PileBench: an open benchmark for long document jobs (test LCC-01)"
+type: software
+authors:
+  - name: "The PileBench authors"
+version: 1.5.0
+date-released: 2026-12-21
+license: Apache-2.0
+repository-code: "https://github.com/phemonenon-sys/pilebench"
+url: "https://github.com/phemonenon-sys/pilebench"
+abstract: >-
+  PileBench is an open benchmark for long document jobs. Its first test, LCC-01, gives an AI
+  system 600 fictional project documents and asks for a contract reconciliation, scored against a
+  hidden answer key. The repository holds the generator, the grader, a harness with four ways of
+  doing the job, the saved record of every model run the project made (by its own account), and
+  a check that runs offline.
+keywords:
+  - benchmark
+  - long-context
+  - llm-evaluation
+  - document-ai
+  - contract-reconciliation
+  - ai-agents

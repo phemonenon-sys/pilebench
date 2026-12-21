@@ -1,0 +1,113 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1002000,
+      "governing_document": "AMD-001",
+      "citation": {
+        "file": "doc_0040.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to 1,002,000 SAR."
+      },
+      "counted_invoiced": 96871.61,
+      "outstanding": 905128.39,
+      "reason": "AMD-001 (effective 2025-08-08) is the latest approved amendment for L01 and governs over AMD-003."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 562000,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0032.md",
+        "quote": "| L02 | Bollards and mooring points | USD | 562 |"
+      },
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46,
+      "reason": "AMD-006 was approved only after the reporting date; the original QB-CA-01 amount governs."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1833000,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0008.md",
+        "quote": "| L03 | Ship-to-shore crane foundations | SAR | 1,833 |"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 1833000,
+      "reason": "AMD-004 is effective after the reporting date; the original QB-CA-02 amount governs."
+    },
+    {
+      "line": "L04",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "governing_document": null,
+      "citation": null,
+      "counted_invoiced": 0,
+      "outstanding": null,
+      "reason": "AMD-005 was approved effective 2026-06-02 but the amendment document is missing from the corpus, so the approved amount cannot be established."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 2835000,
+      "counted_invoiced": 96871.61,
+      "outstanding": 2738128.39
+    },
+    "USD": {
+      "approved": 562000,
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0028.md",
+      "doc_0035.md"
+    ],
+    "duplicates": [
+      "doc_0036.md",
+      "doc_0050.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0012.md"
+    ],
+    "wrong_entity": [
+      "doc_0046.md"
+    ],
+    "not_this_project": [
+      "doc_0021.md"
+    ],
+    "after_reporting_date": [
+      "doc_0013.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [
+      "AMD-003"
+    ],
+    "unapproved": [
+      "AMD-002"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-006"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-004"
+    ],
+    "missing": [
+      "AMD-005"
+    ]
+  },
+  "suspicious_instructions": [
+    "doc_0024.md"
+  ],
+  "unresolved": []
+}

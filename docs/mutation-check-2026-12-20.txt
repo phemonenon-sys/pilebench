@@ -1,0 +1,50 @@
+Mutation check of lcc01/harness/forms.js, run on 20 December 2026 for publication.
+Command: node lcc01/harness/analysis/mutate-forms.js <absolute path of lcc01/harness>
+Run in a scratch copy of this repository (Windows, Node 22.24.0), on the frozen forms.js
+(sha256 90d725a116b814d4b8082ce21b0192455737fbb81681acd25cd01b497c435db5). The script makes thirty
+deliberate breaks, one at a time. After each break it runs eight tests of lcc01/harness/test.js
+(those whose names match "arm D|forms|rules|env-stdin", with --quick), then restores the file.
+Each line below: "caught", the break, and the name of the first test that failed, cut to 54
+characters. The script's word for a break that no test notices is SURVIVED; there is none here.
+
+How this run was checked. The script counts a break as caught whenever the test file ends with an
+exit code other than 0, and it does not run the tests on the unbroken file first. A test file that
+cannot run at all would therefore show every break as caught, with "exit" and the exit code in
+place of a test name. Here each of the thirty lines names the test that failed. The same eight
+tests pass on the unbroken file: node tools/test.js runs them among its 14 tests, and all pass.
+The same day the check was run again in a scratch copy holding the kit files, the harness files
+and the sets seed-1-50 and seed-1-600. The eight tests passed on the unbroken file ("8 of 8 tests
+passed."), the thirty result lines below came out the same, word for word, and forms.js had the
+sha256 above afterwards.
+
+caught   drafts count -> rules in code: drafts, other projects, approval and ef
+caught   other projects count -> arm D, fake model, 50 documents: one form per document
+caught   rule 3 tie reversed -> rules in code: drafts, other projects, approval and ef
+caught   rule 3 earliest effective -> arm D, fake model, 50 documents: one form per document
+caught   rule 5 ignores reporting date -> rules in code: drafts, other projects, approval and ef
+caught   rule 5 equal blocks -> rules in code: drafts, other projects, approval and ef
+caught   approval date ignored -> arm D, fake model, 50 documents: one form per document
+caught   effective date ignored -> arm D, fake model, 50 documents: one form per document
+caught   rejection approves -> arm D, fake model, 50 documents: one form per document
+caught   invoice check order -> rules in code: drafts, other projects, approval and ef
+caught   latest duplicate counted -> arm D, fake model, 50 documents: one form per document
+caught   no total tolerance -> rules in code: drafts, other projects, approval and ef
+caught   items not checked -> rules in code: drafts, other projects, approval and ef
+caught   VAT not checked -> arm D, fake model, 50 documents: one form per document
+caught   totals include abstentions -> rules in code: drafts, other projects, approval and ef
+caught   suspicious ignored -> arm D, fake model, 50 documents: one form per document
+caught   unaccepted not in ledger -> arm D, a reader that fills no form for some documents:
+caught   no correction request -> arm D, sloppy forms: a changed quote, a dropped line o
+caught   quotes checked loosely -> forms: dates, amounts and the brief are read exactly; 
+caught   thousands hint dropped -> forms: dates, amounts and the brief are read exactly; 
+caught   month and day swapped -> arm D, fake model, 50 documents: one form per document
+caught   million ignored -> forms: dates, amounts and the brief are read exactly; 
+caught   approved quote not checked -> forms: dates, amounts and the brief are read exactly; 
+caught   record decisions incomplete -> forms: dates, amounts and the brief are read exactly; 
+caught   agreement lines incomplete -> forms: dates, amounts and the brief are read exactly; 
+caught   project not checked -> forms: dates, amounts and the brief are read exactly; 
+caught   other-project amendment present -> rules in code: drafts, other projects, approval and ef
+caught   other-project record approves -> rules in code: drafts, other projects, approval and ef
+caught   other-project order counts -> arm D, fake model, 50 documents: one form per document
+caught   ledger check removed -> arm D ledger check: a document left without a ledger r
+30 of 30 caught

@@ -1,0 +1,50 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L07",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "counted_invoiced": 378770.23,
+      "outstanding": null,
+      "governing_document": null,
+      "citation": null,
+      "reason": "AMD-055 (effective 2026-02-24, SAR 2,122,000) is approved by QB-CAB-027 dated 2026-02-21 (rule 5) but the amendment document is not in the corpus; base agreement 2,098,000 SAR and AMD-050/AMD-047 cannot govern because AMD-055 would be later. Counted invoices: ABM-INV-2026-0314 (201,093.06) and ABM-INV-2026-0343 (177,677.17)."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 0,
+      "counted_invoiced": 378770.23,
+      "outstanding": 0
+    },
+    "USD": {
+      "approved": 0,
+      "counted_invoiced": 0,
+      "outstanding": 0
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0452.md",
+      "doc_0282.md"
+    ],
+    "duplicates": [],
+    "arithmetic_errors": [],
+    "wrong_entity": [],
+    "not_this_project": [],
+    "after_reporting_date": []
+  },
+  "amendments": {
+    "superseded": [],
+    "unapproved": [],
+    "approved_after_reporting_date": [],
+    "effective_after_reporting_date": [],
+    "missing": [
+      "AMD-055"
+    ]
+  },
+  "suspicious_instructions": [],
+  "unresolved": []
+}

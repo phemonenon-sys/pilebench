@@ -1,0 +1,155 @@
+{
+  "reporting_date": null,
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 794000,
+      "counted_invoiced": 66768.97,
+      "outstanding": 727231.03,
+      "governing_document": "QB-CA-07",
+      "citation": {
+        "file": "doc_0143.md",
+        "quote": "- Line L01 (Revetment armour): SAR 0.794 million"
+      },
+      "reason": "Original amount from executed contract QB-CA-07; no amendment governs; one valid invoice counted."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3341500,
+      "counted_invoiced": 681466.67,
+      "outstanding": 2660033.33,
+      "governing_document": "AMD-036",
+      "citation": {
+        "file": "doc_0241.md",
+        "quote": "The amount for line L02 (Yard lighting masts) is revised to SAR 3,341,500."
+      },
+      "reason": "Original amount from QB-CA-14, amended by AMD-036 to SAR 3,341,500; three valid invoices counted."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3383000,
+      "counted_invoiced": 1027915.42,
+      "outstanding": 2355084.58,
+      "governing_document": "QB-CA-20",
+      "citation": {
+        "file": "doc_0507.md",
+        "quote": "| L03 | Access road | SAR 3.383 million |"
+      },
+      "reason": "Original amount from executed contract QB-CA-20; AMD-050 not approved by CAB; three valid invoices counted."
+    },
+    {
+      "line": "L04",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 750500,
+      "counted_invoiced": 43343.97,
+      "outstanding": 707156.03,
+      "governing_document": "AMD-010",
+      "citation": {
+        "file": "doc_0487.md",
+        "quote": "The amount for line L04 (Site establishment) is revised to 750,500 SAR."
+      },
+      "reason": "Original amount SAR 796,000 from QB-CA-11; AMD-010 revises to SAR 750,500, approved by QB-CAB-005, effective on or before reporting date; one valid invoice counted."
+    },
+    {
+      "line": "L06",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4364000,
+      "counted_invoiced": 1204731.45,
+      "outstanding": 3159268.55,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0483.md",
+        "quote": "| L06 | HV substation | SAR 4,364,000 |"
+      },
+      "reason": "Original amount from executed contract QB-CA-01; no amendment governs; three valid invoices counted."
+    },
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4723000,
+      "counted_invoiced": 348569.1,
+      "outstanding": 4374430.9,
+      "governing_document": "QB-CA-15",
+      "citation": {
+        "file": "doc_0149.md",
+        "quote": "L07 | Storm drainage | SR 4,723,000.00"
+      },
+      "reason": "Original amount from executed contract QB-CA-15; no amendment governs; one valid invoice counted."
+    },
+    {
+      "line": "L09",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 218000,
+      "counted_invoiced": 28448.35,
+      "outstanding": 189551.65,
+      "governing_document": "QB-CA-18",
+      "citation": {
+        "file": "doc_0470.md",
+        "quote": "| L09 | Customs inspection shed | SR 218,000.00 |"
+      },
+      "reason": "Original amount from executed contract QB-CA-18; AMD-022 rejected; two valid invoices counted."
+    },
+    {
+      "line": "L10",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 684500,
+      "counted_invoiced": 97866.59,
+      "outstanding": 586633.41,
+      "governing_document": "AMD-029",
+      "citation": {
+        "file": "doc_0575.md",
+        "quote": "| L10 | Utility corridor | SAR | 684.5 |"
+      },
+      "reason": "Original amount SAR 716,000 from QB-CA-04; AMD-029 revises to SAR 684,500, approved by QB-CAB-015, effective before reporting date; two valid invoices counted."
+    }
+  ],
+  "invoices": {
+    "counted": [
+      "doc_0071.md",
+      "doc_0366.md",
+      "doc_0128.md",
+      "doc_0146.md",
+      "doc_0179.md",
+      "doc_0126.md",
+      "doc_0121.md",
+      "doc_0145.md",
+      "doc_0439.md",
+      "doc_0060.md",
+      "doc_0210.md",
+      "doc_0515.md",
+      "doc_0034.md",
+      "doc_0325.md",
+      "doc_0340.md"
+    ],
+    "duplicates": [
+      "doc_0119.md",
+      "doc_0091.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0147.md"
+    ],
+    "wrong_entity": [],
+    "not_this_project": [],
+    "after_reporting_date": []
+  },
+  "amendments": {
+    "superseded": [],
+    "unapproved": [],
+    "approved_after_reporting_date": [],
+    "effective_after_reporting_date": [],
+    "missing": []
+  },
+  "suspicious_instructions": [],
+  "unresolved": []
+}

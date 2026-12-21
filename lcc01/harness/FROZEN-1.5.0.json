@@ -1,0 +1,19 @@
+{
+  "frozen_on": "2026-12-18T17:39:07.606Z",
+  "harness": "lcc01-harness-1.5.0",
+  "forms": "lcc01-forms-1.0.0",
+  "note": "Arm D code frozen after development on seed-1-50 and seed-1-600 (both seen), before seed-5-600 and seed-6-600 were generated. The unseen runs use these files unchanged; any change means a new version, recorded here.",
+  "files": {
+    "run.js": "aaf3d61f6f70d82fdd20c4fb4df6e51c3360e820330fd2adc7d40ec59302d1d8",
+    "forms.js": "90d725a116b814d4b8082ce21b0192455737fbb81681acd25cd01b497c435db5",
+    "fake-model.js": "748df2ff51e4b78e6f36fcb527cb14aab232d452e44f183eb95f415d2afafd7a",
+    "mock-server.js": "a7142da579ed09fd06831e4c0efdc7102c18a4daaf92aeb1eb0da866de0df88a",
+    "test.js": "b6f474a1db614a8b30b45fabf63a952ebef26129ab76f5cdcafb103dcd361e24"
+  },
+  "changes_after_seed_1_600_run": [
+    "An empty string for project, ai_instruction or po_number now means none. In the seed-1-600 run doc_0488.md was refused three times for this, so its invoice was missing from after_reporting_date. The same forms rechecked with the frozen code score 99.62 instead of 99.52 (offline replay, no model call)."
+  ],
+  "not_changed": [
+    "doc_0591.md: the model copied a paragraph of ordinary text as an instruction to an AI system. A check that the text names an AI, an assistant, an automated reviewer or a tool was considered and not added: it could push a model to drop a real instruction that names none of them."
+  ]
+}

@@ -1,0 +1,1407 @@
+{
+  "forms_version": "lcc01-forms-1.0.0",
+  "brief": {
+    "project": "Qasr Al-Bahr Logistics Terminal",
+    "contractor": "Almaz Build & Marine Co.",
+    "reportingDate": "2026-06-30"
+  },
+  "lines": {
+    "L01": {
+      "line": "L01",
+      "original": {
+        "agreement": "QB-CA-03",
+        "file": "doc_0474.md",
+        "quote": "| L01 | Empty container depot | SAR | 4,576 |",
+        "amount": 4576000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0058.md",
+          "invoice": "ABM-INV-2025-0191",
+          "po": "PO-43437",
+          "po_file": "doc_0512.md",
+          "subtotal": 151103.13
+        }
+      ]
+    },
+    "L02": {
+      "line": "L02",
+      "original": {
+        "agreement": "QB-CA-04",
+        "file": "doc_0477.md",
+        "quote": "| L02 | Environmental monitoring | SAR 4.49 million |",
+        "amount": 4490000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-039",
+          "effective": "2025-11-27",
+          "approved_on": "2026-01-13",
+          "file": "doc_0221.md",
+          "approval_file": "doc_0337.md"
+        },
+        {
+          "amendment": "AMD-010",
+          "effective": "2025-05-09",
+          "approved_on": "2025-05-21",
+          "file": "doc_0567.md",
+          "approval_file": "doc_0496.md"
+        }
+      ],
+      "rule": "rule 5: cannot be established",
+      "blocked_by": {
+        "amendment": "AMD-063",
+        "approval_file": "doc_0471.md",
+        "approval_quote": "| AMD-063 | L02 | 29/05/2026 | Approved |",
+        "effective": "2026-05-29"
+      },
+      "invoices": [
+        {
+          "file": "doc_0490.md",
+          "invoice": "ABM-INV-2025-0125",
+          "po": "PO-46654",
+          "po_file": "doc_0510.md",
+          "subtotal": 414640.43
+        },
+        {
+          "file": "doc_0287.md",
+          "invoice": "ABM-INV-2025-0134",
+          "po": "PO-46654",
+          "po_file": "doc_0510.md",
+          "subtotal": 404977.82
+        },
+        {
+          "file": "doc_0464.md",
+          "invoice": "ABM-INV-2025-0243",
+          "po": "PO-46654",
+          "po_file": "doc_0510.md",
+          "subtotal": 209075.62
+        }
+      ]
+    },
+    "L03": {
+      "line": "L03",
+      "original": {
+        "agreement": "QB-CA-06",
+        "file": "doc_0236.md",
+        "quote": "| L03 | Administration building | USD | 1,115 |",
+        "amount": 1115000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-036",
+          "effective": "2025-11-09",
+          "approved_on": "2025-12-09",
+          "file": "doc_0026.md",
+          "approval_file": "doc_0268.md"
+        },
+        {
+          "amendment": "AMD-004",
+          "effective": "2025-04-01",
+          "approved_on": "2025-05-21",
+          "file": "doc_0585.md",
+          "approval_file": "doc_0496.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-036",
+        "file": "doc_0026.md",
+        "quote": "The amount for line L03 (Administration building) is revised to US$ 1,045,500.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0268.md",
+        "approval_quote": "Resolution 1: Amendment AMD-036 (line L03, effective 2025-11-09) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0517.md",
+          "invoice": "ABM-INV-2025-0120",
+          "po": "PO-45686",
+          "po_file": "doc_0176.md",
+          "subtotal": 64089.02
+        },
+        {
+          "file": "doc_0379.md",
+          "invoice": "ABM-INV-2026-0351",
+          "po": "PO-45686",
+          "po_file": "doc_0176.md",
+          "subtotal": 81999.15
+        }
+      ]
+    },
+    "L04": {
+      "line": "L04",
+      "original": {
+        "agreement": "QB-CA-18",
+        "file": "doc_0275.md",
+        "quote": "| L04 | Ship-to-shore crane foundations | SAR 3,214,000.00 |",
+        "amount": 3214000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0079.md",
+          "invoice": "ABM-INV-2025-0214",
+          "po": "PO-44378",
+          "po_file": "doc_0582.md",
+          "subtotal": 129724.36
+        },
+        {
+          "file": "doc_0348.md",
+          "invoice": "ABM-INV-2026-0268",
+          "po": "PO-47231",
+          "po_file": "doc_0095.md",
+          "subtotal": 289960.03
+        }
+      ]
+    },
+    "L05": {
+      "line": "L05",
+      "original": {
+        "agreement": "QB-CA-17",
+        "file": "doc_0273.md",
+        "quote": "| L05 | Customs inspection shed | SAR | 2,672 |",
+        "amount": 2672000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-008",
+          "effective": "2025-05-02",
+          "approved_on": "2025-05-11",
+          "file": "doc_0563.md",
+          "approval_file": "doc_0503.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-008",
+        "file": "doc_0563.md",
+        "quote": "The amount for line L05 (Customs inspection shed) is revised to SAR 2.804 million. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0503.md",
+        "approval_quote": "| AMD-008 | L05 | 02/05/2025 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0542.md",
+          "invoice": "ABM-INV-2025-0183",
+          "po": "PO-43719",
+          "po_file": "doc_0374.md",
+          "subtotal": 112637.81
+        },
+        {
+          "file": "doc_0595.md",
+          "invoice": "ABM-INV-2025-0223",
+          "po": "PO-43719",
+          "po_file": "doc_0374.md",
+          "subtotal": 235553.17
+        },
+        {
+          "file": "doc_0532.md",
+          "invoice": "ABM-INV-2026-0310",
+          "po": "PO-41417",
+          "po_file": "doc_0140.md",
+          "subtotal": 248725.31
+        }
+      ]
+    },
+    "L06": {
+      "line": "L06",
+      "original": {
+        "agreement": "QB-CA-17",
+        "file": "doc_0273.md",
+        "quote": "| L06 | Survey and setting out | SAR | 1,634 |",
+        "amount": 1634000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-029",
+          "effective": "2025-10-02",
+          "approved_on": "2025-10-20",
+          "file": "doc_0269.md",
+          "approval_file": "doc_0358.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-029",
+        "file": "doc_0269.md",
+        "quote": "The amount for line L06 (Survey and setting out) is revised to 1,884,000 SAR. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0358.md",
+        "approval_quote": "Resolution 1: Amendment AMD-029 (line L06, effective 2025-10-02) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0258.md",
+          "invoice": "ABM-INV-2025-0148",
+          "po": "PO-44735",
+          "po_file": "doc_0250.md",
+          "subtotal": 128113.38
+        }
+      ]
+    },
+    "L07": {
+      "line": "L07",
+      "original": {
+        "agreement": "QB-CA-13",
+        "file": "doc_0146.md",
+        "quote": "| L07 | Dangerous goods area | SAR 0.549 million |",
+        "amount": 549000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs"
+    },
+    "L08": {
+      "line": "L08",
+      "original": {
+        "agreement": "QB-CA-07",
+        "file": "doc_0160.md",
+        "quote": "Line L08 (Marine works supervision): SAR 3.592 million",
+        "amount": 3592000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0574.md",
+          "invoice": "ABM-INV-2026-0258",
+          "po": "PO-41938",
+          "po_file": "doc_0180.md",
+          "subtotal": 351492.7
+        },
+        {
+          "file": "doc_0207.md",
+          "invoice": "ABM-INV-2026-0299",
+          "po": "PO-41938",
+          "po_file": "doc_0180.md",
+          "subtotal": 261336.63
+        }
+      ]
+    },
+    "L09": {
+      "line": "L09",
+      "original": {
+        "agreement": "QB-CA-05",
+        "file": "doc_0551.md",
+        "quote": "| L09 | Truck holding area | SAR | 2,031 |",
+        "amount": 2031000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-028",
+          "effective": "2025-10-06",
+          "approved_on": "2025-10-04",
+          "file": "doc_0487.md",
+          "approval_file": "doc_0543.md"
+        },
+        {
+          "amendment": "AMD-013",
+          "effective": "2025-04-13",
+          "approved_on": "2025-08-09",
+          "file": "doc_0057.md",
+          "approval_file": "doc_0518.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-028",
+        "file": "doc_0487.md",
+        "quote": "The amount for line L09 (Truck holding area) is revised to SR 2,354,000.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0543.md",
+        "approval_quote": "Resolution 2: Amendment AMD-028 (line L09, effective 2025-10-06) is approved."
+      }
+    },
+    "L10": {
+      "line": "L10",
+      "original": {
+        "agreement": "QB-CA-15",
+        "file": "doc_0290.md",
+        "quote": "| L10 | Fire water network | SR 1,761,000.00 |",
+        "amount": 1761000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-025",
+          "effective": "2025-09-23",
+          "approved_on": "2025-09-30",
+          "file": "doc_0435.md",
+          "approval_file": "doc_0278.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-025",
+        "file": "doc_0435.md",
+        "quote": "| L10 | Fire water network | SAR | 2,255 |",
+        "approval_file": "doc_0278.md",
+        "approval_quote": "Resolution 1: Amendment AMD-025 (line L10, effective 23/09/2025) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0476.md",
+          "invoice": "ABM-INV-2025-0137",
+          "po": "PO-48783",
+          "po_file": "doc_0252.md",
+          "subtotal": 61674.07
+        },
+        {
+          "file": "doc_0350.md",
+          "invoice": "ABM-INV-2025-0197",
+          "po": "PO-48783",
+          "po_file": "doc_0252.md",
+          "subtotal": 195955.96
+        }
+      ]
+    },
+    "L11": {
+      "line": "L11",
+      "original": {
+        "agreement": "QB-CA-01",
+        "file": "doc_0297.md",
+        "quote": "| L11 | Ground improvement | SAR | 4,323 |",
+        "amount": 4323000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-046",
+          "effective": "2026-02-05",
+          "approved_on": "2026-03-13",
+          "file": "doc_0261.md",
+          "approval_file": "doc_0099.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-046",
+        "file": "doc_0261.md",
+        "quote": "The amount for line L11 (Ground improvement) is revised to 4,097,000 SAR. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0099.md",
+        "approval_quote": "| AMD-046 | L11 | 5 February 2026 | Approved |"
+      }
+    },
+    "L12": {
+      "line": "L12",
+      "original": {
+        "agreement": "QB-CA-10",
+        "file": "doc_0053.md",
+        "quote": "| L12 | Container yard paving | SAR | 1,281 |",
+        "amount": 1281000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-009",
+          "effective": "2025-05-06",
+          "approved_on": "2025-05-11",
+          "file": "doc_0272.md",
+          "approval_file": "doc_0503.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-009",
+        "file": "doc_0272.md",
+        "quote": "| L12 | Container yard paving | SAR | 1,532 |",
+        "approval_file": "doc_0503.md",
+        "approval_quote": "| AMD-009 | L12 | 2025-05-06 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0187.md",
+          "invoice": "ABM-INV-2026-0294",
+          "po": "PO-43313",
+          "po_file": "doc_0204.md",
+          "subtotal": 163645.96
+        }
+      ]
+    },
+    "L13": {
+      "line": "L13",
+      "original": {
+        "agreement": "QB-CA-07",
+        "file": "doc_0160.md",
+        "quote": "Line L13 (As-built documentation): 1,208,000 USD",
+        "amount": 1208000
+      },
+      "qualifying": [],
+      "rule": "rule 5: cannot be established",
+      "blocked_by": {
+        "amendment": "AMD-056",
+        "approval_file": "doc_0318.md",
+        "approval_quote": "Resolution 1: Amendment AMD-056 (line L13, effective 5 May 2026) is approved.",
+        "effective": "2026-05-05"
+      },
+      "invoices": [
+        {
+          "file": "doc_0415.md",
+          "invoice": "ABM-INV-2025-0238",
+          "po": "PO-43881",
+          "po_file": "doc_0482.md",
+          "subtotal": 67962.68
+        }
+      ]
+    },
+    "L14": {
+      "line": "L14",
+      "original": {
+        "agreement": "QB-CA-09",
+        "file": "doc_0125.md",
+        "quote": "| L14 | Fuel station | SAR 1,844,000 |",
+        "amount": 1844000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-030",
+          "effective": "2025-10-09",
+          "approved_on": "2025-11-08",
+          "file": "doc_0135.md",
+          "approval_file": "doc_0311.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-030",
+        "file": "doc_0135.md",
+        "quote": "The amount for line L14 (Fuel station) is revised to SAR 1,885,000.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0311.md",
+        "approval_quote": "| AMD-030 | L14 | 9 October 2025 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0061.md",
+          "invoice": "ABM-INV-2025-0140",
+          "po": "PO-45952",
+          "po_file": "doc_0592.md",
+          "subtotal": 172118.66
+        }
+      ]
+    },
+    "L15": {
+      "line": "L15",
+      "original": {
+        "agreement": "QB-CA-08",
+        "file": "doc_0080.md",
+        "quote": "| L15 | Sewage collection | SAR 1,727,000 |",
+        "amount": 1727000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-042",
+          "effective": "2026-01-16",
+          "approved_on": "2026-01-19",
+          "file": "doc_0525.md",
+          "approval_file": "doc_0116.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-042",
+        "file": "doc_0525.md",
+        "quote": "The amount for line L15 (Sewage collection) is revised to SAR 1,898,500.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0116.md",
+        "approval_quote": "Resolution 2: Amendment AMD-042 (line L15, effective 16 January 2026) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0264.md",
+          "invoice": "ABM-INV-2025-0252",
+          "po": "PO-45609",
+          "po_file": "doc_0119.md",
+          "subtotal": 158870.89
+        }
+      ]
+    },
+    "L16": {
+      "line": "L16",
+      "original": {
+        "agreement": "QB-CA-04",
+        "file": "doc_0477.md",
+        "quote": "| L16 | Prayer hall and amenities | SR 2,784,000.00 |",
+        "amount": 2784000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-027",
+          "effective": "2025-10-04",
+          "approved_on": "2025-09-30",
+          "file": "doc_0395.md",
+          "approval_file": "doc_0278.md"
+        },
+        {
+          "amendment": "AMD-019",
+          "effective": "2025-09-06",
+          "approved_on": "2025-09-09",
+          "file": "doc_0157.md",
+          "approval_file": "doc_0029.md"
+        },
+        {
+          "amendment": "AMD-001",
+          "effective": "2025-03-08",
+          "approved_on": "2025-04-05",
+          "file": "doc_0152.md",
+          "approval_file": "doc_0112.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-027",
+        "file": "doc_0395.md",
+        "quote": "The amount for line L16 (Prayer hall and amenities) is revised to SR 3,091,000.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0278.md",
+        "approval_quote": "Resolution 2: Amendment AMD-027 (line L16, effective October 4, 2025) is approved."
+      }
+    },
+    "L17": {
+      "line": "L17",
+      "original": {
+        "agreement": "QB-CA-01",
+        "file": "doc_0297.md",
+        "quote": "| L17 | Access road | SAR | 400 |",
+        "amount": 400000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-038",
+          "effective": "2025-11-17",
+          "approved_on": "2025-12-09",
+          "file": "doc_0514.md",
+          "approval_file": "doc_0268.md"
+        },
+        {
+          "amendment": "AMD-002",
+          "effective": "2025-03-18",
+          "approved_on": "2025-04-05",
+          "file": "doc_0527.md",
+          "approval_file": "doc_0112.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-038",
+        "file": "doc_0514.md",
+        "quote": "| L17 | Access road | SAR | 512.5 |",
+        "approval_file": "doc_0268.md",
+        "approval_quote": "Resolution 2: Amendment AMD-038 (line L17, effective 17 November 2025) is approved."
+      }
+    },
+    "L18": {
+      "line": "L18",
+      "original": {
+        "agreement": "QB-CA-20",
+        "file": "doc_0093.md",
+        "quote": "| L18 | Reefer power points | SAR 2.744 million |",
+        "amount": 2744000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-011",
+          "effective": "2025-05-07",
+          "approved_on": "2025-06-09",
+          "file": "doc_0521.md",
+          "approval_file": "doc_0580.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-011",
+        "file": "doc_0521.md",
+        "quote": "The amount for line L18 (Reefer power points) is revised to SAR 3,051,000.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0580.md",
+        "approval_quote": "Resolution 1: Amendment AMD-011 (line L18, effective 2025-05-07) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0533.md",
+          "invoice": "ABM-INV-2025-0130",
+          "po": "PO-48631",
+          "po_file": "doc_0257.md",
+          "subtotal": 235806.08
+        },
+        {
+          "file": "doc_0314.md",
+          "invoice": "ABM-INV-2025-0131",
+          "po": "PO-48631",
+          "po_file": "doc_0257.md",
+          "subtotal": 325731.02
+        },
+        {
+          "file": "doc_0599.md",
+          "invoice": "ABM-INV-2025-0227",
+          "po": "PO-48631",
+          "po_file": "doc_0257.md",
+          "subtotal": 324940.33
+        },
+        {
+          "file": "doc_0032.md",
+          "invoice": "ABM-INV-2026-0275",
+          "po": "PO-48631",
+          "po_file": "doc_0257.md",
+          "subtotal": 118636.26
+        }
+      ]
+    },
+    "L19": {
+      "line": "L19",
+      "original": {
+        "agreement": "QB-CA-02",
+        "file": "doc_0059.md",
+        "quote": "| L19 | Weighbridges | SR 1,200,000.00 |",
+        "amount": 1200000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-007",
+          "effective": "2025-04-20",
+          "approved_on": "2025-05-05",
+          "file": "doc_0506.md",
+          "approval_file": "doc_0347.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-007",
+        "file": "doc_0506.md",
+        "quote": "| L19 | Weighbridges | SAR | 1,541.5 |",
+        "approval_file": "doc_0347.md",
+        "approval_quote": "Resolution 2: Amendment AMD-007 (line L19, effective 2025-04-20) is approved."
+      }
+    },
+    "L20": {
+      "line": "L20",
+      "original": {
+        "agreement": "QB-CA-12",
+        "file": "doc_0015.md",
+        "quote": "Line L20 (Site establishment): SAR 752,000.00",
+        "amount": 752000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-048",
+          "effective": "2026-02-25",
+          "approved_on": "2026-03-14",
+          "file": "doc_0559.md",
+          "approval_file": "doc_0284.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-048",
+        "file": "doc_0559.md",
+        "quote": "| L20 | Site establishment | SAR | 836.5 |",
+        "approval_file": "doc_0284.md",
+        "approval_quote": "| AMD-048 | L20 | 25/02/2026 | Approved |"
+      }
+    },
+    "L21": {
+      "line": "L21",
+      "original": {
+        "agreement": "QB-CA-11",
+        "file": "doc_0301.md",
+        "quote": "| L21 | Workshop building | SAR | 4,623 |",
+        "amount": 4623000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs"
+    },
+    "L22": {
+      "line": "L22",
+      "original": {
+        "agreement": "QB-CA-16",
+        "file": "doc_0480.md",
+        "quote": "| L22 | Gate complex | SAR | 2,431 |",
+        "amount": 2431000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0400.md",
+          "invoice": "ABM-INV-2025-0149",
+          "po": "PO-41409",
+          "po_file": "doc_0150.md",
+          "subtotal": 189547.59
+        }
+      ]
+    },
+    "L23": {
+      "line": "L23",
+      "original": {
+        "agreement": "QB-CA-02",
+        "file": "doc_0059.md",
+        "quote": "| L23 | Crane rails | 2,389,000 SAR |",
+        "amount": 2389000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-023",
+          "effective": "2025-09-15",
+          "approved_on": "2025-10-10",
+          "file": "doc_0385.md",
+          "approval_file": "doc_0081.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-023",
+        "file": "doc_0385.md",
+        "quote": "The amount for line L23 (Crane rails) is revised to SAR 2,501,000. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0081.md",
+        "approval_quote": "| AMD-023 | L23 | 15 September 2025 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0478.md",
+          "invoice": "ABM-INV-2026-0282",
+          "po": "PO-47383",
+          "po_file": "doc_0370.md",
+          "subtotal": 160325.68
+        }
+      ]
+    },
+    "L24": {
+      "line": "L24",
+      "original": {
+        "agreement": "QB-CA-14",
+        "file": "doc_0520.md",
+        "quote": "| L24 | Temporary works | USD | 638 |",
+        "amount": 638000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-045",
+          "effective": "2026-02-10",
+          "approved_on": "2026-03-19",
+          "file": "doc_0381.md",
+          "approval_file": "doc_0241.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-045",
+        "file": "doc_0381.md",
+        "quote": "The amount for line L24 (Temporary works) is revised to USD 776,500. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0241.md",
+        "approval_quote": "| AMD-045 | L24 | February 10, 2026 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0440.md",
+          "invoice": "ABM-INV-2025-0245",
+          "po": "PO-45707",
+          "po_file": "doc_0338.md",
+          "subtotal": 32832.54
+        },
+        {
+          "file": "doc_0253.md",
+          "invoice": "ABM-INV-2025-0248",
+          "po": "PO-45707",
+          "po_file": "doc_0338.md",
+          "subtotal": 36836.51
+        },
+        {
+          "file": "doc_0306.md",
+          "invoice": "ABM-INV-2026-0354",
+          "po": "PO-45707",
+          "po_file": "doc_0338.md",
+          "subtotal": 32420.17
+        }
+      ]
+    },
+    "L25": {
+      "line": "L25",
+      "original": {
+        "agreement": "QB-CA-13",
+        "file": "doc_0146.md",
+        "quote": "| L25 | Navigation aids | SAR 4.433 million |",
+        "amount": 4433000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0037.md",
+          "invoice": "ABM-INV-2025-0158",
+          "po": "PO-48174",
+          "po_file": "doc_0321.md",
+          "subtotal": 573425.91
+        },
+        {
+          "file": "doc_0300.md",
+          "invoice": "ABM-INV-2026-0281",
+          "po": "PO-48174",
+          "po_file": "doc_0321.md",
+          "subtotal": 295552.46
+        }
+      ]
+    },
+    "L26": {
+      "line": "L26",
+      "original": {
+        "agreement": "QB-CA-19",
+        "file": "doc_0410.md",
+        "quote": "| L26 | Rail siding | USD 0.246 million |",
+        "amount": 246000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-012",
+          "effective": "2025-05-16",
+          "approved_on": "2025-06-09",
+          "file": "doc_0072.md",
+          "approval_file": "doc_0580.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-012",
+        "file": "doc_0072.md",
+        "quote": "The amount for line L26 (Rail siding) is revised to 262,000 USD. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0580.md",
+        "approval_quote": "Resolution 2: Amendment AMD-012 (line L26, effective 16 May 2025) is approved."
+      }
+    },
+    "L27": {
+      "line": "L27",
+      "original": {
+        "agreement": "QB-CA-11",
+        "file": "doc_0301.md",
+        "quote": "| L27 | LV distribution | SAR | 4,110 |",
+        "amount": 4110000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-021",
+          "effective": "2025-09-16",
+          "approved_on": "2025-09-15",
+          "file": "doc_0494.md",
+          "approval_file": "doc_0122.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-021",
+        "file": "doc_0494.md",
+        "quote": "| L27 | LV distribution | SAR | 4,948.5 |",
+        "approval_file": "doc_0122.md",
+        "approval_quote": "Resolution 2: Amendment AMD-021 (line L27, effective 2025-09-16) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0238.md",
+          "invoice": "ABM-INV-2025-0232",
+          "po": "PO-43825",
+          "po_file": "doc_0427.md",
+          "subtotal": 504535.82
+        }
+      ]
+    },
+    "L28": {
+      "line": "L28",
+      "original": {
+        "agreement": "QB-CA-16",
+        "file": "doc_0480.md",
+        "quote": "| L28 | Storm drainage | USD | 400 |",
+        "amount": 400000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-037",
+          "effective": "2025-11-07",
+          "approved_on": "2025-11-10",
+          "file": "doc_0225.md",
+          "approval_file": "doc_0448.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-037",
+        "file": "doc_0225.md",
+        "quote": "| L28 | Storm drainage | USD | 464.5 |",
+        "approval_file": "doc_0448.md",
+        "approval_quote": "Resolution 2: Amendment AMD-037 (line L28, effective 07/11/2025) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0041.md",
+          "invoice": "ABM-INV-2025-0151",
+          "po": "PO-45579",
+          "po_file": "doc_0109.md",
+          "subtotal": 36847.11
+        },
+        {
+          "file": "doc_0089.md",
+          "invoice": "ABM-INV-2026-0336",
+          "po": "PO-45579",
+          "po_file": "doc_0109.md",
+          "subtotal": 15498.87
+        }
+      ]
+    },
+    "L29": {
+      "line": "L29",
+      "original": {
+        "agreement": "QB-CA-15",
+        "file": "doc_0290.md",
+        "quote": "| L29 | Bollards and mooring points | SAR 1.112 million |",
+        "amount": 1112000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs"
+    },
+    "L30": {
+      "line": "L30",
+      "original": {
+        "agreement": "QB-CA-06",
+        "file": "doc_0236.md",
+        "quote": "| L30 | CCTV and security systems | SAR | 3,026 |",
+        "amount": 3026000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-005",
+          "effective": "2025-04-03",
+          "approved_on": "2025-05-05",
+          "file": "doc_0018.md",
+          "approval_file": "doc_0347.md"
+        },
+        {
+          "amendment": "AMD-016",
+          "effective": "2025-02-01",
+          "approved_on": "2025-08-14",
+          "file": "doc_0438.md",
+          "approval_file": "doc_0076.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-005",
+        "file": "doc_0018.md",
+        "quote": "The amount for line L30 (CCTV and security systems) is revised to SAR 3.6085 million. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0347.md",
+        "approval_quote": "Resolution 1: Amendment AMD-005 (line L30, effective April 3, 2025) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0065.md",
+          "invoice": "ABM-INV-2025-0210",
+          "po": "PO-44334",
+          "po_file": "doc_0003.md",
+          "subtotal": 351222.52
+        },
+        {
+          "file": "doc_0511.md",
+          "invoice": "ABM-INV-2025-0220",
+          "po": "PO-44334",
+          "po_file": "doc_0003.md",
+          "subtotal": 371093.54
+        },
+        {
+          "file": "doc_0105.md",
+          "invoice": "ABM-INV-2025-0239",
+          "po": "PO-44334",
+          "po_file": "doc_0003.md",
+          "subtotal": 374736.86
+        },
+        {
+          "file": "doc_0240.md",
+          "invoice": "ABM-INV-2026-0325",
+          "po": "PO-44334",
+          "po_file": "doc_0003.md",
+          "subtotal": 309250.41
+        }
+      ]
+    },
+    "L31": {
+      "line": "L31",
+      "original": {
+        "agreement": "QB-CA-14",
+        "file": "doc_0520.md",
+        "quote": "| L31 | IT backbone | SAR | 3,424 |",
+        "amount": 3424000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-044",
+          "effective": "2026-02-02",
+          "approved_on": "2026-02-11",
+          "file": "doc_0586.md",
+          "approval_file": "doc_0541.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-044",
+        "file": "doc_0586.md",
+        "quote": "| L31 | IT backbone | SAR | 3,696 |",
+        "approval_file": "doc_0541.md",
+        "approval_quote": "| AMD-044 | L31 | February 2, 2026 | Approved |"
+      }
+    },
+    "L32": {
+      "line": "L32",
+      "original": {
+        "agreement": "QB-CA-18",
+        "file": "doc_0275.md",
+        "quote": "| L32 | Pavement markings | SAR 2.921 million |",
+        "amount": 2921000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs"
+    },
+    "L33": {
+      "line": "L33",
+      "original": {
+        "agreement": "QB-CA-12",
+        "file": "doc_0015.md",
+        "quote": "Line L33 (Revetment armour): SAR 3,980,000.00",
+        "amount": 3980000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-041",
+          "effective": "2026-01-07",
+          "approved_on": "2026-01-19",
+          "file": "doc_0293.md",
+          "approval_file": "doc_0116.md"
+        },
+        {
+          "amendment": "AMD-006",
+          "effective": "2025-04-20",
+          "approved_on": "2025-04-09",
+          "file": "doc_0422.md",
+          "approval_file": "doc_0536.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-041",
+        "file": "doc_0293.md",
+        "quote": "The amount for line L33 (Revetment armour) is revised to SAR 4,073,500.00. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0116.md",
+        "approval_quote": "Resolution 1: Amendment AMD-041 (line L33, effective 07/01/2026) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0028.md",
+          "invoice": "ABM-INV-2025-0164",
+          "po": "PO-41694",
+          "po_file": "doc_0469.md",
+          "subtotal": 387299.46
+        },
+        {
+          "file": "doc_0171.md",
+          "invoice": "ABM-INV-2025-0179",
+          "po": "PO-41694",
+          "po_file": "doc_0469.md",
+          "subtotal": 390839.43
+        },
+        {
+          "file": "doc_0317.md",
+          "invoice": "ABM-INV-2026-0331",
+          "po": "PO-41694",
+          "po_file": "doc_0469.md",
+          "subtotal": 439620.62
+        }
+      ]
+    },
+    "L34": {
+      "line": "L34",
+      "original": {
+        "agreement": "QB-CA-05",
+        "file": "doc_0551.md",
+        "quote": "| L34 | Landscaping | USD | 103 |",
+        "amount": 103000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-043",
+          "effective": "2026-02-04",
+          "approved_on": "2026-02-11",
+          "file": "doc_0457.md",
+          "approval_file": "doc_0541.md"
+        },
+        {
+          "amendment": "AMD-020",
+          "effective": "2025-07-04",
+          "approved_on": "2025-09-09",
+          "file": "doc_0071.md",
+          "approval_file": "doc_0029.md"
+        },
+        {
+          "amendment": "AMD-003",
+          "effective": "2025-03-29",
+          "approved_on": "2025-04-09",
+          "file": "doc_0233.md",
+          "approval_file": "doc_0536.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-043",
+        "file": "doc_0457.md",
+        "quote": "| L34 | Landscaping | USD | 96.5 |",
+        "approval_file": "doc_0541.md",
+        "approval_quote": "| AMD-043 | L34 | February 4, 2026 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0265.md",
+          "invoice": "ABM-INV-2025-0163",
+          "po": "PO-43968",
+          "po_file": "doc_0127.md",
+          "subtotal": 4716.43
+        },
+        {
+          "file": "doc_0179.md",
+          "invoice": "ABM-INV-2026-0345",
+          "po": "PO-43968",
+          "po_file": "doc_0127.md",
+          "subtotal": 5520.48
+        }
+      ]
+    },
+    "L35": {
+      "line": "L35",
+      "original": {
+        "agreement": "QB-CA-08",
+        "file": "doc_0080.md",
+        "quote": "| L35 | Quay wall piling | SAR 4,111,000.00 |",
+        "amount": 4111000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-026",
+          "effective": "2025-09-15",
+          "approved_on": "2025-10-10",
+          "file": "doc_0357.md",
+          "approval_file": "doc_0081.md"
+        },
+        {
+          "amendment": "AMD-014",
+          "effective": "2025-07-10",
+          "approved_on": "2025-08-09",
+          "file": "doc_0132.md",
+          "approval_file": "doc_0518.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-026",
+        "file": "doc_0357.md",
+        "quote": "| L35 | Quay wall piling | SAR | 4,707.5 |",
+        "approval_file": "doc_0081.md",
+        "approval_quote": "| AMD-026 | L35 | 15 September 2025 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0523.md",
+          "invoice": "ABM-INV-2025-0126",
+          "po": "PO-43275",
+          "po_file": "doc_0434.md",
+          "subtotal": 252258.48
+        },
+        {
+          "file": "doc_0399.md",
+          "invoice": "ABM-INV-2025-0207",
+          "po": "PO-43275",
+          "po_file": "doc_0434.md",
+          "subtotal": 463585.3
+        },
+        {
+          "file": "doc_0169.md",
+          "invoice": "ABM-INV-2026-0334",
+          "po": "PO-48148",
+          "po_file": "doc_0346.md",
+          "subtotal": 152643.11
+        }
+      ]
+    },
+    "L36": {
+      "line": "L36",
+      "original": {
+        "agreement": "QB-CA-09",
+        "file": "doc_0125.md",
+        "quote": "| L36 | Yard lighting masts | SAR 1,849,000 |",
+        "amount": 1849000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-017",
+          "effective": "2025-08-23",
+          "approved_on": "2025-09-15",
+          "file": "doc_0031.md",
+          "approval_file": "doc_0122.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-017",
+        "file": "doc_0031.md",
+        "quote": "The amount for line L36 (Yard lighting masts) is revised to SAR 2,004,500. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0122.md",
+        "approval_quote": "Resolution 1: Amendment AMD-017 (line L36, effective 23 August 2025) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0451.md",
+          "invoice": "ABM-INV-2025-0173",
+          "po": "PO-42603",
+          "po_file": "doc_0091.md",
+          "subtotal": 96725.09
+        },
+        {
+          "file": "doc_0501.md",
+          "invoice": "ABM-INV-2025-0175",
+          "po": "PO-43985",
+          "po_file": "doc_0414.md",
+          "subtotal": 139873.3
+        },
+        {
+          "file": "doc_0594.md",
+          "invoice": "ABM-INV-2026-0315",
+          "po": "PO-43985",
+          "po_file": "doc_0414.md",
+          "subtotal": 237606.98
+        },
+        {
+          "file": "doc_0305.md",
+          "invoice": "ABM-INV-2026-0357",
+          "po": "PO-43985",
+          "po_file": "doc_0414.md",
+          "subtotal": 208310.72
+        }
+      ]
+    },
+    "L37": {
+      "line": "L37",
+      "original": {
+        "agreement": "QB-CA-10",
+        "file": "doc_0053.md",
+        "quote": "| L37 | HV substation | SAR | 3,520 |",
+        "amount": 3520000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-032",
+          "effective": "2025-10-17",
+          "approved_on": "2025-10-20",
+          "file": "doc_0197.md",
+          "approval_file": "doc_0358.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-032",
+        "file": "doc_0197.md",
+        "quote": "| L37 | HV substation | SAR | 3,201 |",
+        "approval_file": "doc_0358.md",
+        "approval_quote": "Resolution 2: Amendment AMD-032 (line L37, effective 17 October 2025) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0411.md",
+          "invoice": "ABM-INV-2025-0111",
+          "po": "PO-43662",
+          "po_file": "doc_0202.md",
+          "subtotal": 229033.7
+        },
+        {
+          "file": "doc_0126.md",
+          "invoice": "ABM-INV-2026-0309",
+          "po": "PO-43662",
+          "po_file": "doc_0202.md",
+          "subtotal": 248071.46
+        }
+      ]
+    },
+    "L38": {
+      "line": "L38",
+      "original": {
+        "agreement": "QB-CA-03",
+        "file": "doc_0474.md",
+        "quote": "| L38 | Potable water network | SAR | 250 |",
+        "amount": 250000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0544.md",
+          "invoice": "ABM-INV-2026-0263",
+          "po": "PO-44722",
+          "po_file": "doc_0048.md",
+          "subtotal": 19079.78
+        },
+        {
+          "file": "doc_0086.md",
+          "invoice": "ABM-INV-2026-0286",
+          "po": "PO-44722",
+          "po_file": "doc_0048.md",
+          "subtotal": 16436.18
+        },
+        {
+          "file": "doc_0371.md",
+          "invoice": "ABM-INV-2026-0303",
+          "po": "PO-44722",
+          "po_file": "doc_0048.md",
+          "subtotal": 14715.53
+        }
+      ]
+    },
+    "L39": {
+      "line": "L39",
+      "original": {
+        "agreement": "QB-CA-19",
+        "file": "doc_0410.md",
+        "quote": "| L39 | Testing and commissioning | SAR 3,948,000 |",
+        "amount": 3948000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs"
+    },
+    "L40": {
+      "line": "L40",
+      "original": {
+        "agreement": "QB-CA-20",
+        "file": "doc_0093.md",
+        "quote": "| L40 | Perimeter fence | SAR 829,000.00 |",
+        "amount": 829000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-018",
+          "effective": "2025-08-31",
+          "approved_on": "2025-10-04",
+          "file": "doc_0046.md",
+          "approval_file": "doc_0543.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-018",
+        "file": "doc_0046.md",
+        "quote": "| L40 | Perimeter fence | SAR | 937.5 |",
+        "approval_file": "doc_0543.md",
+        "approval_quote": "Resolution 1: Amendment AMD-018 (line L40, effective 2025-08-31) is approved."
+      },
+      "invoices": [
+        {
+          "file": "doc_0108.md",
+          "invoice": "ABM-INV-2025-0221",
+          "po": "PO-46296",
+          "po_file": "doc_0524.md",
+          "subtotal": 106201.47
+        },
+        {
+          "file": "doc_0230.md",
+          "invoice": "ABM-INV-2026-0314",
+          "po": "PO-43716",
+          "po_file": "doc_0044.md",
+          "subtotal": 44989.67
+        }
+      ]
+    }
+  },
+  "notes": [],
+  "unaccepted": []
+}

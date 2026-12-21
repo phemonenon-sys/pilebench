@@ -1,0 +1,4 @@
+# Every file is stored and checked out byte for byte. The kit's files are hashed (lcc01/FROZEN.json,
+# the manifests, lcc01/harness/FROZEN-1.5.0.json) and the saved ledgers hold the hash of each
+# document. A checkout that turns LF into CRLF breaks all of them. Do not remove this line.
+* -text

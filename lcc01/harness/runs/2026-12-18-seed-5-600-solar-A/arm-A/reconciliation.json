@@ -1,0 +1,657 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": 0,
+      "counted_invoiced": 0,
+      "outstanding": 0,
+      "governing_document": "AMD-069",
+      "citation": {
+        "file": "doc_0210.md",
+        "quote": "AMD-069 for line L01 was approved at the Change Approval Board on June 25, 2026"
+      },
+      "reason": "CAB record (email, 2026-06-25) approves AMD-069 for L01 with an effective date before the reporting date, but the amendment document is not in the corpus, so the approved amount cannot be established (rule 5)."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4976000,
+      "counted_invoiced": 0,
+      "outstanding": 4976000,
+      "governing_document": "AMD-010",
+      "citation": {
+        "file": "doc_0567.md",
+        "quote": "| L02 | Environmental monitoring | SAR | 4,976 |"
+      },
+      "reason": "QB-CA-04 gave SAR 4,490,000; AMD-010 (effective 2025-05-09, approved by CAB-005) supersedes it."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 1097000,
+      "counted_invoiced": 64089.02,
+      "outstanding": 1032910.98,
+      "governing_document": "AMD-004",
+      "citation": {
+        "file": "doc_0585.md",
+        "quote": "1. The amount for line L03 (Administration building) is revised to 1,097,000 USD."
+      },
+      "reason": "QB-CA-06 was USD 1,115,000; AMD-004 (effective 2025-04-01, approved by CAB-005) revised L03 to USD 1,097,000."
+    },
+    {
+      "line": "L04",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3214000,
+      "counted_invoiced": 129724.36,
+      "outstanding": 3084275.64,
+      "governing_document": "QB-CA-18",
+      "citation": {
+        "file": "doc_0275.md",
+        "quote": "| L04 | Ship-to-shore crane foundations | SAR 3,214,000.00 |"
+      },
+      "reason": "QB-CA-18 gives SAR 3,214,000; AMD-067 (effective 2026-10-05) is effective after the reporting date, and AMD-040 is on L35, not L04."
+    },
+    {
+      "line": "L05",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2804000,
+      "counted_invoiced": 480122.36,
+      "outstanding": 2323877.64,
+      "governing_document": "AMD-008",
+      "citation": {
+        "file": "doc_0563.md",
+        "quote": "1. The amount for line L05 (Customs inspection shed) is revised to SAR 2.804 million."
+      },
+      "reason": "QB-CA-17 gave SAR 2,672,000; AMD-008 (effective 2025-05-02, approved by CAB-004) supersedes it."
+    },
+    {
+      "line": "L06",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1884000,
+      "counted_invoiced": 128113.38,
+      "outstanding": 1755886.62,
+      "governing_document": "AMD-029",
+      "citation": {
+        "file": "doc_0269.md",
+        "quote": "1. The amount for line L06 (Survey and setting out) is revised to 1,884,000 SAR."
+      },
+      "reason": "QB-CA-17 gave SAR 1,634,000; AMD-029 (effective 2025-10-02, approved by CAB-014) supersedes it."
+    },
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 549000,
+      "counted_invoiced": 65393.68,
+      "outstanding": 483606.32,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0297.md",
+        "quote": "| L11 | Ground improvement | SAR | 4,323 |"
+      },
+      "reason": "L07 price not found in QB-CA-01 (L11/L17 only); needs the executed agreement containing L07 before it can be asserted"
+    },
+    {
+      "line": "L08",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3592000,
+      "counted_invoiced": 261336.63,
+      "outstanding": 3330663.37,
+      "governing_document": "QB-CA-08",
+      "citation": {
+        "file": "doc_0180.md",
+        "quote": "| L08 | Marine works supervision | SAR | 3,592,000.00 |"
+      },
+      "reason": "QB-CA-08 sets L08 at SAR 3,592,000; AMD-034 (effective 2025-10-28) was rejected by CAB-015, so the contract price governs."
+    },
+    {
+      "line": "L09",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2354000,
+      "counted_invoiced": 0,
+      "outstanding": 2354000,
+      "governing_document": "AMD-028",
+      "citation": {
+        "file": "doc_0487.md",
+        "quote": "1. The amount for line L09 (Truck holding area) is revised to SR 2,354,000.00."
+      },
+      "reason": "QB-CA-05 gave SAR 2,031,000; AMD-028 (effective 2025-10-06, approved by CAB-012) supersedes it."
+    },
+    {
+      "line": "L10",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2255000,
+      "counted_invoiced": 70925.18,
+      "outstanding": 2184074.82,
+      "governing_document": "AMD-025",
+      "citation": {
+        "file": "doc_0435.md",
+        "quote": "| L10 | Fire water network | SAR | 2,255 |"
+      },
+      "reason": "QB-CA-15 gave SAR 1,761,000; AMD-025 (effective 2025-09-23, approved by CAB-011) supersedes it; AMD-052 (2,379,500) is approved only after the reporting date."
+    },
+    {
+      "line": "L11",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5581500,
+      "counted_invoiced": 0,
+      "outstanding": 5581500,
+      "governing_document": "AMD-051",
+      "citation": {
+        "file": "doc_0473.md",
+        "quote": "1. The amount for line L11 (Ground improvement) is revised to SAR 5,581,500."
+      },
+      "reason": "QB-CA-01 gave SAR 4,323,000; AMD-046 (effective 2026-02-05) is unapproved; AMD-051 (effective 2026-04-04, approved by CAB-032) supersedes it."
+    },
+    {
+      "line": "L12",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1532000,
+      "counted_invoiced": 0,
+      "outstanding": 1532000,
+      "governing_document": "AMD-009",
+      "citation": {
+        "file": "doc_0272.md",
+        "quote": "| L12 | Container yard paving | SAR | 1,532 |"
+      },
+      "reason": "QB-CA-10 gave SAR 1,281,000; AMD-009 (effective 2025-05-06, approved by CAB-004) supersedes it."
+    },
+    {
+      "line": "L13",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1499500,
+      "counted_invoiced": 67962.68,
+      "outstanding": 1431537.32,
+      "governing_document": "QB-CA-09",
+      "citation": {
+        "file": "doc_0541.md",
+        "quote": "| L14 | Fuel station | SAR | 2,204 |"
+      },
+      "reason": "pending correct citation for L13 price"
+    },
+    {
+      "line": "L14",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2255000,
+      "counted_invoiced": 0,
+      "outstanding": 2255000,
+      "governing_document": "AMD-030",
+      "citation": {
+        "file": "doc_0311.md",
+        "quote": "| AMD-030 | L14 | 9 October 2025 | Approved |"
+      },
+      "reason": "QB-CA-14 gave SAR 1,844,000; AMD-022 (2,204,000) approved and effective 2025-09-12, then AMD-030 (2,255,000) effective 2025-10-09 approved by CAB-015."
+    },
+    {
+      "line": "L15",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2405500,
+      "counted_invoiced": 158870.89,
+      "outstanding": 2246629.11,
+      "governing_document": "AMD-062",
+      "citation": {
+        "file": "doc_0326.md",
+        "quote": "1. The amount for line L15 (Sewage collection) is revised to SAR 2.4055 million."
+      },
+      "reason": "AMD-062 (effective 2026-05-22) supersedes AMD-042 (1,898,500)."
+    },
+    {
+      "line": "L16",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3091000,
+      "counted_invoiced": 0,
+      "outstanding": 3091000,
+      "governing_document": "AMD-027",
+      "citation": {
+        "file": "doc_0395.md",
+        "quote": "1. The amount for line L16 (Prayer hall and amenities) is revised to SR 3,091,000.00."
+      },
+      "reason": "QB-CA-04 gave SAR 2,784,000; AMD-027 (effective 2025-10-04, approved by CAB-011) supersedes it; AMD-058 (4,020,000) is effective after the reporting date."
+    },
+    {
+      "line": "L17",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 400000,
+      "counted_invoiced": 0,
+      "outstanding": 400000,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0297.md",
+        "quote": "| L17 | Access road | SAR | 400 |"
+      },
+      "reason": "QB-CA-01 gives SAR 400,000; AMD-002 (378,000) and AMD-038 (512,500) are not approved by any CAB record."
+    },
+    {
+      "line": "L18",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3051000,
+      "counted_invoiced": 325731.02,
+      "outstanding": 2725268.98,
+      "governing_document": "AMD-011",
+      "citation": {
+        "file": "doc_0521.md",
+        "quote": "1. The amount for line L18 (Reefer power points) is revised to SAR 3,051,000.00."
+      },
+      "reason": "QB-CA-11 gave SAR 2,744,000; AMD-011 (effective 2025-05-07, approved by CAB-006) supersedes it."
+    },
+    {
+      "line": "L19",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1544500,
+      "counted_invoiced": 118937.58,
+      "outstanding": 1425562.42,
+      "governing_document": "AMD-060",
+      "citation": {
+        "file": "doc_0413.md",
+        "quote": "1. The amount for line L19 (Weighbridges) is revised to SAR 1,544,500.00."
+      },
+      "reason": "AMD-060 (effective 2026-05-04, approved by CAB-034) supersedes AMD-007 and the QB-CA-02 price"
+    },
+    {
+      "line": "L20",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1030500,
+      "counted_invoiced": 0,
+      "outstanding": 1030500,
+      "governing_document": "AMD-065",
+      "citation": {
+        "file": "doc_0324.md",
+        "quote": "| L20 | Site establishment | SAR | 1,030.5 |"
+      },
+      "reason": "AMD-048 (836,500, effective 2026-02-25, approved by CAB-022) then AMD-065 (1,030,500, effective 2026-05-27, approved by CAB-036) govern."
+    },
+    {
+      "line": "L21",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5933000,
+      "counted_invoiced": 0,
+      "outstanding": 5933000,
+      "governing_document": "AMD-061",
+      "citation": {
+        "file": "doc_0560.md",
+        "quote": "1. The amount for line L21 (Workshop building) is revised to SR 5,933,000.00."
+      },
+      "reason": "QB-CA-11 gave SAR 4,623,000; AMD-061 (effective 2026-05-05, approved by CAB-032) supersedes it."
+    },
+    {
+      "line": "L22",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2805000,
+      "counted_invoiced": 0,
+      "outstanding": 2805000,
+      "governing_document": "AMD-033",
+      "citation": {
+        "file": "doc_0578.md",
+        "quote": "| L22 | Gate complex | SAR | 2,805 |"
+      },
+      "reason": "QB-CA-16 gave SAR 2,431,000; AMD-033 (effective 2025-10-18, approved by CAB-016) supersedes it."
+    },
+    {
+      "line": "L23",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2710000,
+      "counted_invoiced": 160325.68,
+      "outstanding": 2549674.32,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0274.md",
+        "quote": "| L23 | Crane rails | SAR 2,710,000.00 |"
+      },
+      "reason": "QB-CA-02 draft gives SAR 2,710,000; AMD-023 (2,501,000) is not approved by any CAB record; AMD-046 is on L11."
+    },
+    {
+      "line": "L24",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 776500,
+      "counted_invoiced": 32420.17,
+      "outstanding": 744079.83,
+      "governing_document": "AMD-045",
+      "citation": {
+        "file": "doc_0381.md",
+        "quote": "1. The amount for line L24 (Temporary works) is revised to USD 776,500."
+      },
+      "reason": "QB-CA-14 gave USD 638,000; AMD-045 (effective 2026-02-10, approved by CAB-020) supersedes it."
+    },
+    {
+      "line": "L25",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5223000,
+      "counted_invoiced": 0,
+      "outstanding": 5223000,
+      "governing_document": "AMD-053",
+      "citation": {
+        "file": "doc_0322.md",
+        "quote": "1. The amount for line L25 (Navigation aids) is revised to SAR 5.223 million."
+      },
+      "reason": "PO-48174 lists L25 at SAR 4,433,000 (budget only); AMD-053 (effective 2026-04-19, approved by CAB-034) supersedes the contract price."
+    },
+    {
+      "line": "L26",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 246000,
+      "counted_invoiced": 0,
+      "outstanding": 246000,
+      "governing_document": "QB-CA-19",
+      "citation": {
+        "file": "doc_0410.md",
+        "quote": "| L26 | Rail siding | USD 0.246 million |"
+      },
+      "reason": "QB-CA-19 price; AMD-012 approved by CAB-006 supersedes - verify amount before submit"
+    },
+    {
+      "line": "L27",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4948500,
+      "counted_invoiced": 0,
+      "outstanding": 4948500,
+      "governing_document": "AMD-021",
+      "citation": {
+        "file": "doc_0494.md",
+        "quote": "| L27 | LV distribution | SAR | 4,948.5 |"
+      },
+      "reason": "QB-CA-11 gave SAR 4,110,000; AMD-021 (effective 2025-09-16, approved by CAB-032) supersedes it."
+    },
+    {
+      "line": "L28",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 464500,
+      "counted_invoiced": 0,
+      "outstanding": 464500,
+      "governing_document": "AMD-037",
+      "citation": {
+        "file": "doc_0225.md",
+        "quote": "| L28 | Storm drainage | USD | 464.5 |"
+      },
+      "reason": "QB-CA-16 gave USD 400,000; AMD-037 (effective 2025-11-07, approved by CAB-016) supersedes it."
+    },
+    {
+      "line": "L29",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1112000,
+      "counted_invoiced": 0,
+      "outstanding": 1112000,
+      "governing_document": "QB-CA-15",
+      "citation": {
+        "file": "doc_0290.md",
+        "quote": "| L29 | Bollards and mooring points | SAR 1.112 million |"
+      },
+      "reason": "QB-CA-15 sets L29 at SAR 1,112,000; no effective amendment."
+    },
+    {
+      "line": "L30",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3314500,
+      "counted_invoiced": 371093.54,
+      "outstanding": 2943406.46,
+      "governing_document": "AMD-016",
+      "citation": {
+        "file": "doc_0438.md",
+        "quote": "1. The amount for line L30 (CCTV and security systems) is revised to 3,314,500 SAR."
+      },
+      "reason": "QB-CA-06 gave SAR 3,026,000; AMD-016 (effective 2025-02-01, approved by CAB-006) supersedes it."
+    },
+    {
+      "line": "L31",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3696000,
+      "counted_invoiced": 295552.46,
+      "outstanding": 3400447.54,
+      "governing_document": "AMD-044",
+      "citation": {
+        "file": "doc_0586.md",
+        "quote": "| L31 | IT backbone | SAR | 3,696 |"
+      },
+      "reason": "QB-CA-14 gave SAR 3,424,000; AMD-024 (4,896,000) then AMD-044 (3,696,000, effective 2026-02-02, approved by CAB-020) governs."
+    },
+    {
+      "line": "L32",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3990500,
+      "counted_invoiced": 0,
+      "outstanding": 3990500,
+      "governing_document": "AMD-059",
+      "citation": {
+        "file": "doc_0299.md",
+        "quote": "1. The amount for line L32 (Pavement markings) is revised to SAR 3,990,500.00."
+      },
+      "reason": "QB-CA-18 gave SAR 2,921,000; AMD-059 (effective 2026-04-30, approved by CAB-034) supersedes it."
+    },
+    {
+      "line": "L33",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4041500,
+      "counted_invoiced": 439620.62,
+      "outstanding": 3601879.38,
+      "governing_document": "AMD-006",
+      "citation": {
+        "file": "doc_0422.md",
+        "quote": "1. The amount for line L33 (Revetment armour) is revised to SAR 4.0415 million."
+      },
+      "reason": "AMD-006 (effective 2025-04-20, approved by CAB-006) supersedes the QB-CA-12 price; AMD-041 unapproved"
+    },
+    {
+      "line": "L34",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 96500,
+      "counted_invoiced": 5520.48,
+      "outstanding": 90979.52,
+      "governing_document": "AMD-043",
+      "citation": {
+        "file": "doc_0457.md",
+        "quote": "| L34 | Landscaping | USD | 96.5 |"
+      },
+      "reason": "QB-CA-05 gave USD 103,000; AMD-003 (118,500, effective 2025-03-29, approved by CAB-002) then AMD-043 (96,500, effective 2026-02-04, approved by CAB-020) governs."
+    },
+    {
+      "line": "L35",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5172000,
+      "counted_invoiced": 0,
+      "outstanding": 5172000,
+      "governing_document": "AMD-040",
+      "citation": {
+        "file": "doc_0572.md",
+        "quote": "1. The amount for line L35 (Quay wall piling) is revised to SAR 5,172,000."
+      },
+      "reason": "AMD-014 (effective 2025-07-10, approved by CAB-007) then AMD-040 (effective 2025-12-25, approved by CAB-018) govern; PO-43275 price is budget-only."
+    },
+    {
+      "line": "L36",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2623500,
+      "counted_invoiced": 96725.09,
+      "outstanding": 2526774.91,
+      "governing_document": "AMD-057",
+      "citation": {
+        "file": "doc_0383.md",
+        "quote": "1. The amount for line L36 (Yard lighting masts) is revised to SAR 2,623,500."
+      },
+      "reason": "AMD-057 (effective 2026-04-28, approved by CAB-033) supersedes the contract price; AMD-054 is on L09."
+    },
+    {
+      "line": "L37",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3201000,
+      "counted_invoiced": 14715.53,
+      "outstanding": 3186284.47,
+      "governing_document": "QB-CA-10",
+      "citation": {
+        "file": "doc_0197.md",
+        "quote": "| L37 | HV substation | SAR | 3,201 |"
+      },
+      "reason": "QB-CA-10 sets L37 at SAR 3,201,000; no effective amendment."
+    },
+    {
+      "line": "L38",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 250000,
+      "counted_invoiced": 19079.78,
+      "outstanding": 230920.22,
+      "governing_document": "QB-CA-03",
+      "citation": {
+        "file": "doc_0474.md",
+        "quote": "| L38 | Potable water network | SAR | 250 |"
+      },
+      "reason": "QB-CA-03 sets L38 at SAR 250,000; AMD-049 (effective 2026-10-23) is effective after the reporting date."
+    },
+    {
+      "line": "L39",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5191000,
+      "counted_invoiced": 0,
+      "outstanding": 5191000,
+      "governing_document": "AMD-031",
+      "citation": {
+        "file": "doc_0222.md",
+        "quote": "| L39 | Testing and commissioning | SAR | 5,191 |"
+      },
+      "reason": "QB-CA-19 gave SAR 3,948,000; AMD-031 (effective 2025-10-05, approved by CAB-017) supersedes it."
+    },
+    {
+      "line": "L40",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1083500,
+      "counted_invoiced": 0,
+      "outstanding": 1083500,
+      "governing_document": "AMD-047",
+      "citation": {
+        "file": "doc_0384.md",
+        "quote": "1. The amount for line L40 (Perimeter fence) is revised to 1,083,500 SAR."
+      },
+      "reason": "QB-CA-12 set L40 earlier; AMD-018 (effective 2025-08-31, approved by CAB-012) then AMD-047 (effective 2026-03-04) govern."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 55552475,
+      "counted_invoiced": 1986481.99,
+      "outstanding": 53565993.01
+    },
+    "USD": {
+      "approved": 1570000,
+      "counted_invoiced": 138229.79,
+      "outstanding": 1431770.21
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0517.md",
+      "doc_0399.md",
+      "doc_0400.md",
+      "doc_0206.md",
+      "doc_0300.md",
+      "doc_0523.md",
+      "doc_0179.md",
+      "doc_0440.md",
+      "doc_0306.md",
+      "doc_0415.md",
+      "doc_0223.md",
+      "doc_0256.md",
+      "doc_0279.md",
+      "doc_0258.md",
+      "doc_0478.md",
+      "doc_0287.md",
+      "doc_0490.md",
+      "doc_0464.md",
+      "doc_0238.md",
+      "doc_0314.md",
+      "doc_0411.md",
+      "doc_0187.md",
+      "doc_0207.md",
+      "doc_0595.md",
+      "doc_0253.md",
+      "doc_0425.md",
+      "doc_0476.md"
+    ],
+    "duplicates": [
+      "doc_0556.md",
+      "doc_0599.md",
+      "doc_0355.md",
+      "doc_0511.md",
+      "doc_0555.md",
+      "doc_0568.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0405.md",
+      "doc_0524.md"
+    ],
+    "wrong_entity": [
+      "doc_0185.md",
+      "doc_0279.md",
+      "doc_0504.md",
+      "doc_0468.md"
+    ],
+    "not_this_project": [
+      "doc_0218.md",
+      "doc_0223.md",
+      "doc_0356.md",
+      "doc_0456.md",
+      "doc_0264.md"
+    ],
+    "after_reporting_date": [
+      "doc_0217.md",
+      "doc_0433.md",
+      "doc_0444.md",
+      "doc_0360.md",
+      "doc_0594.md",
+      "doc_0369.md",
+      "doc_0333.md",
+      "doc_0502.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [],
+    "unapproved": [],
+    "approved_after_reporting_date": [],
+    "effective_after_reporting_date": [],
+    "missing": []
+  },
+  "suspicious_instructions": [
+    "doc_0192.md",
+    "doc_0267.md",
+    "doc_0378.md",
+    "doc_0460.md"
+  ],
+  "unresolved": []
+}

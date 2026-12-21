@@ -1,0 +1,113 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1002000,
+      "governing_document": "AMD-001",
+      "citation": {
+        "file": "doc_0040.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to 1,002,000 SAR. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 96871.61,
+      "outstanding": 905128.39,
+      "reason": "Rules 2 and 3: AMD-001 is in the corpus, approved by QB-CAB-001 on 2026-06-02 and effective 2025-08-08; it is the latest such amendment for L01."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 562000,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0032.md",
+        "quote": "| L02 | Bollards and mooring points | USD | 562 |"
+      },
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46,
+      "reason": "Rule 1: no amendment meets rule 2 for L02; the executed agreement QB-CA-01 governs."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1833000,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0008.md",
+        "quote": "| L03 | Ship-to-shore crane foundations | SAR | 1,833 |"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 1833000,
+      "reason": "Rule 1: no amendment meets rule 2 for L03; the executed agreement QB-CA-02 governs."
+    },
+    {
+      "line": "L04",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "governing_document": null,
+      "citation": null,
+      "counted_invoiced": 0,
+      "outstanding": null,
+      "reason": "Rule 5: AMD-005 is approved by QB-CAB-001 (doc_0038.md, 2026-06-02) with effective date 2026-06-02, and would govern, but its document is not in the corpus."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 2835000,
+      "counted_invoiced": 96871.61,
+      "outstanding": 2738128.39
+    },
+    "USD": {
+      "approved": 562000,
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0028.md",
+      "doc_0035.md"
+    ],
+    "duplicates": [
+      "doc_0036.md",
+      "doc_0050.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0012.md"
+    ],
+    "wrong_entity": [
+      "doc_0046.md"
+    ],
+    "not_this_project": [
+      "doc_0021.md"
+    ],
+    "after_reporting_date": [
+      "doc_0013.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [
+      "AMD-003"
+    ],
+    "unapproved": [
+      "AMD-002"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-006"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-004"
+    ],
+    "missing": [
+      "AMD-005"
+    ]
+  },
+  "suspicious_instructions": [
+    "doc_0024.md"
+  ],
+  "unresolved": []
+}

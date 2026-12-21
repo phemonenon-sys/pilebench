@@ -1,0 +1,60 @@
+{
+  "docs": 600,
+  "lines": 40,
+  "usd_lines": 6,
+  "corpus_chars": 2014148,
+  "est_tokens_chars_div_4": 503537,
+  "target_tokens": 500000,
+  "doc_types": {
+    "approval": 40,
+    "po": 80,
+    "corr": 100,
+    "invoice": 100,
+    "minutes": 18,
+    "weather": 15,
+    "amendment": 75,
+    "agreement": 25,
+    "cr": 50,
+    "circular": 19,
+    "logistics": 18,
+    "hse": 18,
+    "diary": 21,
+    "ncr": 17,
+    "report": 3,
+    "wadi_agreement": 1
+  },
+  "amendment_kinds": {
+    "missing_governs": 2,
+    "retro_pair_a": 1,
+    "retro_pair_b": 1,
+    "future_effective": 6,
+    "approved_after_rd": 10,
+    "rejected": 3,
+    "unapproved_claimed": 5,
+    "unapproved": 4,
+    "valid": 35,
+    "retro_single": 2,
+    "missing_not_governing": 1,
+    "other_project": 8
+  },
+  "invoice_kinds": {
+    "arithmetic:items_off": 2,
+    "not_this_project": 10,
+    "after_rd": 8,
+    "valid": 57,
+    "arithmetic:vat_rate": 2,
+    "arithmetic:total_off": 3,
+    "duplicate": 13,
+    "wrong_entity": 5
+  },
+  "injections": {
+    "govern": 2,
+    "zero": 2,
+    "count_lookalike": 2
+  },
+  "cannot_be_established": [
+    "L02",
+    "L13"
+  ],
+  "approval_records": 40
+}

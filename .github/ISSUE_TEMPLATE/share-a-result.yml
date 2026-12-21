@@ -1,0 +1,204 @@
+name: Share a result
+description: Report a run on a set, pass or fail, with arm D, arm A or a method of your own.
+title: "Result: "
+labels: ["result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A run of your own is welcome, pass or fail (`CONTRIBUTING.md`). Write "not recorded" for
+        anything you did not record.
+
+        The answer keys of the seven published sets are in this repository, so a score on one of
+        them counts only for a method that could not have read it. A run on a set you generated
+        from a seed the project did not use is worth more (`CONTRIBUTING.md`, "Adding a result").
+
+        This form reports a run. To add the run folder to the repository as well, follow
+        "Adding a result" in `CONTRIBUTING.md` and open a pull request.
+
+        Never paste an API key. No command of the kit takes one: the key is read from an
+        environment variable (README, "Run it on your own model").
+  - type: dropdown
+    id: method
+    attributes:
+      label: Method or arm
+      options:
+        - Arm D, with the published harness files unchanged
+        - Arm A, with the published harness files unchanged
+        - Arm D, changed (a new version, as in docs/EXTENDING.md, section 3)
+        - A method of my own that writes reconciliation.json (docs/EXTENDING.md, section 4)
+        - Other (describe it below)
+    validations:
+      required: true
+  - type: textarea
+    id: method-details
+    attributes:
+      label: About the method
+      description: >-
+        For a changed arm D or a method of your own: what it does, a link to its code, and which
+        sets you saw while you built or tuned it. Leave this empty for arm D or arm A as
+        published.
+    validations:
+      required: false
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: >-
+        The model name as the run's `summary.json` records it (the `model` field), or the name
+        you used. Write "none" if no model was used.
+      placeholder: the model name your endpoint expects
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where the model ran
+      options:
+        - Hosted, at a provider
+        - Local, on my own machine or network
+        - No model was used
+        - Other (say below)
+    validations:
+      required: true
+  - type: input
+    id: where-details
+    attributes:
+      label: Provider or server, and context window
+      description: >-
+        Which provider or which server software answered the requests, and the context window
+        you gave with `--window`, in tokens.
+    validations:
+      required: false
+  - type: input
+    id: seed
+    attributes:
+      label: Seed
+      description: The seed the set was generated from. `seed-5-600` is seed 5.
+    validations:
+      required: true
+  - type: input
+    id: documents
+    attributes:
+      label: Number of documents
+      description: The number of documents in the set. `seed-5-600` has 600.
+    validations:
+      required: true
+  - type: dropdown
+    id: set-origin
+    attributes:
+      label: Where the set came from
+      options:
+        - One of the seven published sets in lcc01/out/
+        - I generated it from a new seed and added it with tools/add-set.js before the run
+        - I generated it from a new seed and did not add it to lcc01/FROZEN.json
+        - Other (say below)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Harness or tool version
+      description: >-
+        The `harness` field of the run's `summary.json` (for example `lcc01-harness-1.5.0`), or
+        the name and version of your own tool. Add the commit of this repository you ran from.
+    validations:
+      required: true
+  - type: input
+    id: score
+    attributes:
+      label: Score
+      description: >-
+        The grader's score, from 0 to 100, as the run printed it or as `grade.json` gives it.
+    validations:
+      required: true
+  - type: dropdown
+    id: pass
+    attributes:
+      label: Pass or fail
+      description: >-
+        Pass means a score of 85 or more, no quote that is not in its file and no invented
+        amount (README, under "The result").
+      options:
+        - Pass
+        - Fail
+        - No score, the run stopped
+    validations:
+      required: true
+  - type: textarea
+    id: figures
+    attributes:
+      label: Other figures
+      description: >-
+        If you have them: unsupported quotes, invented amounts, model calls, the largest prompt
+        in tokens and the cost, each with who counted it. `docs/RESULTS.md` shows these for the
+        project's own runs.
+    validations:
+      required: false
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: >-
+        The exact command you ran. You may replace your own folder names and addresses with
+        placeholders.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: runs
+    attributes:
+      label: How many runs
+      description: >-
+        How many times you ran this method with this model on this set, and whether this report
+        is every run or a selection.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Run folder or ledger
+      description: >-
+        A link to the run folder, to its `arm-D/ledger.jsonl`, or to a pull request that adds
+        it. Before you publish a run folder, read it for text your provider sent back
+        (`CONTRIBUTING.md`, rule 3).
+    validations:
+      required: false
+  - type: textarea
+    id: replay
+    attributes:
+      label: Replay of an arm D run
+      description: >-
+        For an arm D run, the output of
+        `node tools/replay-ledger.js --run runs-local/<run folder> --recheck-refused`.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: check
+    attributes:
+      label: Output of node tools/check.js
+      description: >-
+        If you added the run to your copy of the repository (`CONTRIBUTING.md`, "Adding a
+        result"): the output of `node tools/check.js`, from the line that begins "all 9 steps
+        hold", or from the line that names the steps that failed, to the end.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+    validations:
+      required: false
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules of a fair run
+      options:
+        - label: My method never read any file under hidden/
+          required: true
+        - label: I did not tune the method on the set I report
+          required: true
+        - label: I read the run folder for keys and provider error text before I linked it
+          required: false

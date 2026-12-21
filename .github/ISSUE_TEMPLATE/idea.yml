@@ -1,0 +1,70 @@
+name: Idea
+description: Propose a new method, a new kind of set, or a generator of less regular documents.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        `docs/EXTENDING.md` lists ways to take the kit further, from the least work to the most,
+        and the rules that keep new results checkable. It may already answer part of your idea.
+
+        The kit and harness files under `lcc01/` are fixed by hash records: a change to a harness
+        file is a new version, and saved runs are never edited (`CONTRIBUTING.md`, rules 1 and 2). An idea that adds beside arm D,
+        instead of changing it, keeps old and new comparable on the same sets.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of idea
+      options:
+        - A new method (a new arm, or a method of my own that writes reconciliation.json)
+        - A new kind of set
+        - A generator that writes less regular documents
+        - A change to arm D (the form, the checks or the rules)
+        - Another kind of job
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would be built or changed, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: shows
+    attributes:
+      label: What it would show
+      description: >-
+        Which question it would answer, or which statement in the README it would test. For
+        example: where a model starts to matter, or where the checks start to fail
+        (`docs/EXTENDING.md`, section 5).
+    validations:
+      required: true
+  - type: textarea
+    id: answer-key
+    attributes:
+      label: How the result would be checked
+      description: >-
+        How anyone would know whether an answer is right. The kit generates its documents so
+        that every set has an answer key (`docs/EXTENDING.md`, section 6). A new generator or a
+        new kind of set needs a way to make one.
+    validations:
+      required: false
+  - type: textarea
+    id: files
+    attributes:
+      label: Files it would add or change
+      description: Which files the idea would add, and which existing files it would change.
+    validations:
+      required: false
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you work on it?
+      options:
+        - Yes, I plan to open a pull request
+        - Maybe, with help
+        - No, this is only an idea
+    validations:
+      required: false

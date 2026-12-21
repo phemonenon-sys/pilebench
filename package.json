@@ -1,0 +1,37 @@
+{
+  "name": "pilebench",
+  "version": "1.5.0",
+  "private": true,
+  "description": "PileBench: an open benchmark for long document jobs. Test LCC-01 gives an AI system 600 fictional project documents for a contract reconciliation; one method passes it with one model call per document, a ledger and rules in code.",
+  "keywords": [
+    "benchmark",
+    "llm",
+    "long-context",
+    "ai-agents",
+    "llm-evaluation",
+    "document-ai",
+    "contract-reconciliation",
+    "evals"
+  ],
+  "homepage": "https://github.com/phemonenon-sys/pilebench#readme",
+  "bugs": {
+    "url": "https://github.com/phemonenon-sys/pilebench/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phemonenon-sys/pilebench.git"
+  },
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node tools/check.js",
+    "test": "node tools/test.js",
+    "verify": "node tools/verify-frozen.js",
+    "replay": "node tools/replay-ledger.js --all",
+    "results": "node tools/make-results.js",
+    "add-set": "node tools/add-set.js"
+  }
+}

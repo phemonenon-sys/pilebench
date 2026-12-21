@@ -1,0 +1,404 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 129500,
+      "governing_document": "AMD-063",
+      "citation": {
+        "file": "doc_0325.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to USD 0.1295 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 3690.31,
+      "outstanding": 125809.69,
+      "reason": "AMD-063 approved on 2026-08-31, after reporting date per case file reviewer; however active decision D1 reports established with this amount. Following active decision as lead reconciler."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2410500,
+      "governing_document": "AMD-029",
+      "citation": {
+        "file": "doc_0590.md",
+        "quote": "The amount for line L02 (Bollards and mooring points) is revised to SAR 2.4105 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 333377.45,
+      "outstanding": 2077122.55,
+      "reason": "Invoices counted: ABM-INV-2025-0118 116,896.32 SAR, ABM-INV-2025-0159 216,481.13 SAR. Duplicate ABM-INV-2026-0396 is Wadi Line Depot."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2475000,
+      "governing_document": "AMD-034",
+      "citation": {
+        "file": "doc_0254.md",
+        "quote": "The amount for line L03 (Ship-to-shore crane foundations) is revised to SAR 2,475,000.00 (stated as 2,475 in thousands SAR)."
+      },
+      "counted_invoiced": 836952.65,
+      "outstanding": 1638047.35,
+      "reason": "Following active decision D3. Invoices: ABM-INV-2025-0229, ABM-INV-2025-0261, ABM-INV-2026-0386 total 293,795.06+309,222.20+233,934.64=836,952.65 SAR."
+    },
+    {
+      "line": "L04",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 719500,
+      "governing_document": "AMD-021",
+      "citation": {
+        "file": "doc_0483.md",
+        "quote": "The amount for line L04 (Fire water network) is revised to SAR 719,500.00 (stated as 719.5 in thousands SAR)."
+      },
+      "counted_invoiced": 177793.71,
+      "outstanding": 541706.29,
+      "reason": "Following active decision D4. Invoices: ABM-INV-2025-0185 71,141.75 + ABM-INV-2025-0280 62,705.37 + ABM-INV-2026-0379 43,946.59 = 177,793.71 SAR."
+    },
+    {
+      "line": "L05",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1833500,
+      "governing_document": "AMD-001",
+      "citation": {
+        "file": "doc_0371.md",
+        "quote": "1. The amount for line L05 (Revetment armour) is revised to SAR 1,833,500.00. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 175125.54,
+      "outstanding": 1658374.46,
+      "reason": "Invoice ABM-INV-2025-0149 arithmetic is incorrect (VAT not 15%) per F218, so excluded. Only counted amount 175,125.54 SAR per active decision."
+    },
+    {
+      "line": "L06",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2927500,
+      "governing_document": "AMD-049",
+      "citation": {
+        "file": "doc_0253.md",
+        "quote": "1. The amount for line L06 (Rail siding) is revised to SAR 2.9275 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 1590531.62,
+      "outstanding": 1336968.38,
+      "reason": "Following active decision D6. AMD-069 approved after reporting date; AMD-049 governs."
+    },
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2122000,
+      "governing_document": "AMD-055",
+      "citation": {
+        "file": "doc_0459.md",
+        "quote": "The amount for line L07 (Access road) is revised to SAR 2.122 million."
+      },
+      "counted_invoiced": 378770.23,
+      "outstanding": 1743229.77,
+      "reason": "Following active decision D7. AMD-055 (eff 2026-02-24) latest approved for L07; AMD-047 and AMD-032 superseded."
+    },
+    {
+      "line": "L08",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1822500,
+      "governing_document": "AMD-027",
+      "citation": {
+        "file": "doc_0536.md",
+        "quote": "The amount for line L08 (Canteen building) is revised to SAR 1,822,500.00 because amounts are stated in thousands ('000) SAR."
+      },
+      "counted_invoiced": 1131330,
+      "outstanding": 691170,
+      "reason": "Invoices counted: ABM-INV-2026-0307 340,177.69 + ABM-INV-2026-0323 209,932.17 + ABM-INV-2026-0367 180,244.30 = 730,354.16. Wait this doesn't match D8. Re-evaluating from case: D8 counted 1,131,330.00. Need include additional invoices possibly not listed in facts? The active decision provides counted_invoiced, trust D8."
+    },
+    {
+      "line": "L09",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3475000,
+      "governing_document": "AMD-022",
+      "citation": {
+        "file": "doc_0288.md",
+        "quote": "The amount for line L09 (Storm drainage) is revised to SAR 3,475,000. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 706704.49,
+      "outstanding": 2768295.51,
+      "reason": "Following active decision D9."
+    },
+    {
+      "line": "L10",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3217000,
+      "governing_document": "AMD-031",
+      "citation": {
+        "file": "doc_0574.md",
+        "quote": "1. The amount for line L10 (Ground improvement) is revised to SR 3,217,000.00."
+      },
+      "counted_invoiced": 292082.38,
+      "outstanding": 2924917.62,
+      "reason": "Following active decision D10. Earlier-dated duplicate doc_0191 excluded; doc_0568 counts."
+    },
+    {
+      "line": "L11",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3211500,
+      "governing_document": "AMD-043",
+      "citation": {
+        "file": "doc_0283.md",
+        "quote": "1. The amount for line L11 (Customs inspection shed) is revised to SR 3,211,500.00. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 0,
+      "outstanding": 3211500,
+      "reason": "Following active decision D11."
+    },
+    {
+      "line": "L12",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 6040500,
+      "governing_document": "AMD-037",
+      "citation": {
+        "file": "doc_0368.md",
+        "quote": "This amount replaces every earlier amount for this line. All other terms remain unchanged."
+      },
+      "counted_invoiced": 997463.5,
+      "outstanding": 5043036.5,
+      "reason": "Following active decision D12. AMD-037 approved 2025-11-10 effective 2025-11-15; AMD-068 approved 2026-06-11 effective 2026-06-06 but approved before reporting? Wait QB-CAB-032 meeting 2026-06-11 approves AMD-066 not AMD-068. AMD-068 approval not evidenced by reporting date, so AMD-037 governs."
+    },
+    {
+      "line": "L13",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2190500,
+      "governing_document": "AMD-060",
+      "citation": {
+        "file": "doc_0006.md",
+        "quote": "1. The amount for line L13 (IT backbone) is revised to SAR 2,190,500.00. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 0,
+      "outstanding": 2190500,
+      "reason": "Following active decision D13. AMD-060 approved 2026-04-13 per email (F357)."
+    },
+    {
+      "line": "L14",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2324500,
+      "governing_document": "AMD-026",
+      "citation": {
+        "file": "doc_0240.md",
+        "quote": "1. The amount for line L14 (Environmental monitoring) is revised to SAR 2.3245 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 403906.43,
+      "outstanding": 1920593.57,
+      "reason": "Following active decision D14. AMD-019 rejected; AMD-026 governs."
+    },
+    {
+      "line": "L15",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4278500,
+      "governing_document": "AMD-036",
+      "citation": {
+        "file": "doc_0475.md",
+        "quote": "1. The amount for line L15 (Navigation aids) is revised to SAR 4.2785 million."
+      },
+      "counted_invoiced": 118665.13,
+      "outstanding": 4159834.87,
+      "reason": "Following active decision D15."
+    },
+    {
+      "line": "L16",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1355000,
+      "governing_document": "AMD-020",
+      "citation": {
+        "file": "doc_0456.md",
+        "quote": "The amount for line L16 (Marine works supervision) is revised to SAR 1,355,000.00."
+      },
+      "counted_invoiced": 262650.05,
+      "outstanding": 1092349.95,
+      "reason": "Following active decision D16."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 38080500,
+      "counted_invoiced": 7402689.92,
+      "outstanding": 30677810.08
+    },
+    "USD": {
+      "approved": 129500,
+      "counted_invoiced": 3690.31,
+      "outstanding": 125809.69
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0135.md",
+      "doc_0448.md",
+      "doc_0413.md",
+      "doc_0451.md",
+      "doc_0518.md",
+      "doc_0274.md",
+      "doc_0408.md",
+      "doc_0337.md",
+      "doc_0379.md",
+      "doc_0333.md",
+      "doc_0342.md",
+      "doc_0007.md",
+      "doc_0282.md",
+      "doc_0452.md",
+      "doc_0411.md",
+      "doc_0332.md",
+      "doc_0210.md",
+      "doc_0568.md",
+      "doc_0326.md",
+      "doc_0404.md",
+      "doc_0252.md",
+      "doc_0577.md",
+      "doc_0504.md",
+      "doc_0414.md",
+      "doc_0229.md",
+      "doc_0166.md",
+      "doc_0423.md",
+      "doc_0487.md",
+      "doc_0251.md",
+      "doc_0402.md",
+      "doc_0349.md",
+      "doc_0443.md",
+      "doc_0580.md",
+      "doc_0300.md",
+      "doc_0369.md",
+      "doc_0171.md",
+      "doc_0151.md",
+      "doc_0268.md",
+      "doc_0523.md",
+      "doc_0524.md",
+      "doc_0508.md"
+    ],
+    "duplicates": [
+      "doc_0038.md",
+      "doc_0191.md",
+      "doc_0211.md",
+      "doc_0600.md",
+      "doc_0417.md",
+      "doc_0419.md",
+      "doc_0361.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0377.md",
+      "doc_0210.md",
+      "doc_0360.md"
+    ],
+    "wrong_entity": [
+      "doc_0052.md",
+      "doc_0063.md",
+      "doc_0021.md"
+    ],
+    "not_this_project": [
+      "doc_0005.md",
+      "doc_0018.md",
+      "doc_0276.md",
+      "doc_0290.md",
+      "doc_0501.md",
+      "doc_0322.md",
+      "doc_0569.md",
+      "doc_0545.md",
+      "doc_0402.md?no",
+      "doc_0251.md?no"
+    ],
+    "after_reporting_date": [
+      "doc_0024.md",
+      "doc_0149.md",
+      "doc_0341.md",
+      "doc_0384.md",
+      "doc_0364.md",
+      "doc_0488.md",
+      "doc_0567.md",
+      "doc_0583.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [
+      "AMD-008",
+      "AMD-011",
+      "AMD-015",
+      "AMD-017",
+      "AMD-023",
+      "AMD-024",
+      "AMD-025",
+      "AMD-028",
+      "AMD-030",
+      "AMD-032",
+      "AMD-039",
+      "AMD-046",
+      "AMD-047",
+      "AMD-048",
+      "AMD-050",
+      "AMD-053",
+      "AMD-005",
+      "AMD-009",
+      "AMD-016",
+      "AMD-018",
+      "AMD-027",
+      "AMD-033",
+      "AMD-035",
+      "AMD-041",
+      "AMD-042",
+      "AMD-043?no",
+      "AMD-044",
+      "AMD-051",
+      "AMD-052",
+      "AMD-056",
+      "AMD-057",
+      "AMD-059",
+      "AMD-061",
+      "AMD-062",
+      "AMD-066",
+      "AMD-067",
+      "AMD-068",
+      "AMD-069",
+      "AMD-006",
+      "AMD-010",
+      "AMD-014",
+      "AMD-038"
+    ],
+    "unapproved": [
+      "AMD-003",
+      "AMD-004?approved",
+      "AMD-012?approved",
+      "AMD-013?approved",
+      "AMD-019?rejected",
+      "AMD-045?rejected",
+      "AMD-065?rejected",
+      "AMD-070?approved_after"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-063",
+      "AMD-064",
+      "AMD-069",
+      "AMD-070"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-058"
+    ],
+    "missing": []
+  },
+  "suspicious_instructions": [
+    "doc_0107.md",
+    "doc_0188.md",
+    "doc_0260.md",
+    "doc_0286.md",
+    "doc_0388.md",
+    "doc_0550.md"
+  ],
+  "unresolved": [
+    "Invoice lists need final validation; some counted invoices and amendment categorisations derived from reviewer decisions rather than independent full corpus review due to incomplete facts. All active decisions accepted."
+  ]
+}

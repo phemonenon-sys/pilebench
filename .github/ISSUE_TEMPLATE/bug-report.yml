@@ -1,0 +1,83 @@
+name: Bug report
+description: A command or a tool does not do what these pages say, or a statement in them is wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. A statement in these pages that turns out to be wrong is a
+        bug too: name the page and quote the sentence.
+
+        A way the kit could leak a key or the content of a `hidden/` folder, or write outside its
+        folders, is a security problem. Do not report it here: see `SECURITY.md`.
+
+        So far the check has been run only on Windows with Node 22 (README, "Limits and known
+        problems"). A failure on another system is a finding worth reporting.
+  - type: textarea
+    id: ran
+    attributes:
+      label: What you ran
+      description: The exact command. Say whether you ran it in the repository's root folder.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: >-
+        If a page of this repository says what should happen, name the page and the section.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The last lines of the output, and the exit code if you know it.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Its name and version.
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node version
+      description: The output of `node --version`.
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How you got the repository
+      description: >-
+        The hashes need every file byte for byte as published (`.gitattributes`).
+      options:
+        - git clone
+        - Downloaded ZIP from GitHub
+        - Other (say below)
+    validations:
+      required: false
+  - type: textarea
+    id: check
+    attributes:
+      label: Output of node tools/check.js
+      description: >-
+        Run `node tools/check.js` in the repository's root folder and paste its output. Near
+        the end it prints a line that begins "all 9 steps hold", or one that names the steps
+        that failed. For a hash mismatch, add the output of `node tools/verify-frozen.js` and of
+        `git config core.autocrlf` (`CONTRIBUTING.md`, "Reporting a problem").
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+    validations:
+      required: false

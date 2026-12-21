@@ -1,0 +1,314 @@
+{
+  "reporting_date": null,
+  "lines": [
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 930000,
+      "counted_invoiced": 49200.09,
+      "outstanding": 880799.91,
+      "governing_document": "QB-CA-20",
+      "citation": {
+        "file": "doc_0016.md",
+        "quote": "L02 | Gate complex | SAR 930,000.00"
+      },
+      "reason": "Original amount from executed agreement QB-CA-20; AMD-042 unapproved; counted invoice ABM-INV-2025-0173 (doc_0488.md); invoices using PO-48626 (doc_0087.md) not this project; invoice doc_0099.md after reporting date."
+    },
+    {
+      "line": "L04",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2641000,
+      "counted_invoiced": 0,
+      "outstanding": 2641000,
+      "governing_document": "QB-CA-19",
+      "citation": {
+        "file": "doc_0149.md",
+        "quote": "L04 | Workshop building | SAR | 2,641"
+      },
+      "reason": "Original amount from executed contract QB-CA-19; no amendments effective on or before reporting date; no counted invoices."
+    },
+    {
+      "line": "L06",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1019000,
+      "counted_invoiced": 38532.86,
+      "outstanding": 980467.14,
+      "governing_document": "AMD-050",
+      "citation": {
+        "file": "doc_0452.md",
+        "quote": "Resolution 1: Amendment AMD-050 (line L06, effective 2026-04-02) is approved."
+      },
+      "reason": "Original amount 1,019,000 SAR from QB-CA-13. AMD-050 is approved by CAB on 2026-04-23, effective 2026-04-02 (before reporting date); no other amendment found. Invoice ABM-INV-2025-0245 (doc_0573.md) counts."
+    },
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 85000,
+      "counted_invoiced": 42759.7,
+      "outstanding": 42240.3,
+      "governing_document": "QB-CA-04",
+      "citation": {
+        "file": "doc_0477.md",
+        "quote": "L07 | LV distribution | US$ 85,000.00"
+      },
+      "reason": "Original amount 85,000 USD from executed agreement QB-CA-04 (F356, doc_0477.md). No amendments affecting L07. Counted invoices: ABM-INV-2025-0202 (10,871.44), ABM-INV-2025-0277 (7,874.46), ABM-INV-2025-0284 (10,905.38), ABM-INV-2026-0326 (3,606.02), ABM-INV-2026-0400 (9,502.40). Sum: 10,871.44+7,874.46+10,905.38+3,606.02+9,502.40=42,759.70. Outstanding: 85,000-42,759.70=42,240.30."
+    },
+    {
+      "line": "L11",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2638000,
+      "counted_invoiced": 0,
+      "outstanding": 2638000,
+      "governing_document": "QB-CA-16",
+      "citation": {
+        "file": "doc_0287.md",
+        "quote": "L11 | Sewage collection | SR 2,638,000.00"
+      },
+      "reason": "Original amount from executed agreement QB-CA-16; no amendments found; both invoices (doc_0354.md and doc_0595.md) are dated after the reporting date."
+    },
+    {
+      "line": "L12",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4548000,
+      "counted_invoiced": 579103.23,
+      "outstanding": 3968896.77,
+      "governing_document": "QB-CA-03",
+      "citation": {
+        "file": "doc_0501.md",
+        "quote": "L12 | Dangerous goods area | SAR | 4,548"
+      },
+      "reason": "Original amount 4,548,000 SAR from executed agreement QB-CA-03 (table in thousands). AMD-068 effective 2026-12-29 after reporting date, does not govern. Invoices: doc_0195.md (354,000.33) and doc_0200.md (225,102.90) counted; doc_0201.md arithmetic error (VAT wrong)."
+    },
+    {
+      "line": "L16",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 973000,
+      "counted_invoiced": 0,
+      "outstanding": 973000,
+      "governing_document": "QB-CA-19",
+      "citation": {
+        "file": "doc_0149.md",
+        "quote": "L16 | Truck holding area | USD | 973"
+      },
+      "reason": "Original amount from executed agreement QB-CA-19 governs. AMD-069 effective 9 August 2026 is after reporting date 30 June 2026, so does not meet rule 2c. No invoices counted for L16."
+    },
+    {
+      "line": "L17",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2088000,
+      "counted_invoiced": 0,
+      "outstanding": 2088000,
+      "governing_document": "QB-CA-10",
+      "citation": {
+        "file": "doc_0075.md",
+        "quote": "L17 | Yard lighting masts | SAR 2,088,000.00"
+      },
+      "reason": "AMD-064 is effective after reporting date, so original amount governs."
+    },
+    {
+      "line": "L18",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5286000,
+      "counted_invoiced": 235235.21,
+      "outstanding": 5050764.79,
+      "governing_document": "AMD-002",
+      "citation": {
+        "file": "doc_0470.md",
+        "quote": "The amount for line L18 (Fender system) is revised to SR 5,286,000.00"
+      },
+      "reason": "AMD-002 effective 2025-01-21, approved 2025-03-07, is latest effective governing amendment; original amount 2,555,000 superseded. Invoice doc_0165.md counts for PO-47372, line L18, subtotal 235,235.21 SAR."
+    },
+    {
+      "line": "L21",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5826000,
+      "counted_invoiced": 353781.31,
+      "outstanding": 5472218.69,
+      "governing_document": "AMD-019",
+      "citation": {
+        "file": "doc_0088.md",
+        "quote": "The amount for line L21 (Crane rails) is revised to SR 5,826,000.00"
+      },
+      "reason": "Original amount 4,577,000 SAR from QB-CA-18 (F17). AMD-019 (doc_0088.md) revises L21 to SR 5,826,000.00 effective 2025-08-12, approved by CAB QB-CAB-009 on 2025-08-13 (F391, F415) - meets rule 2 (effective date 2025-08-12 <= reporting date 2026-06-30, approval date 2025-08-13 <= reporting date). No other amendments govern (later effective date). Invoice ABM-INV-2025-0184 (doc_0150.md) issued by Almaz Build & Marine Co., quotes PO-43414 (project Qasr Al-Bahr Logistics Terminal, line L21), invoice date 22/04/2025 <= reporting date, arithmetic correct (subtotal 353,781.31, VAT 15% = 53067.1965 rounded to 53,067.20, total 406,848.51), no earlier duplicate. Counted subtotal 353,781.31 SAR. Outstanding = 5,826,000 - 353,781.31 = 5,472,218.69."
+    },
+    {
+      "line": "L22",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "counted_invoiced": 18329.45,
+      "outstanding": null,
+      "governing_document": null,
+      "citation": null,
+      "reason": null
+    },
+    {
+      "line": "L23",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4060000,
+      "counted_invoiced": 800474.38,
+      "outstanding": 3259525.62,
+      "governing_document": "QB-CA-05",
+      "citation": {
+        "file": "doc_0014.md",
+        "quote": "L23 | Weighbridges | SAR | 4,060"
+      },
+      "reason": "Original amount 4,060,000 SAR from executed agreement QB-CA-05; AMD-056 effective after reporting date so original governs; two counted invoices total 800,474.38 SAR."
+    },
+    {
+      "line": "L25",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 1057000,
+      "counted_invoiced": 189848.93,
+      "outstanding": 867151.07,
+      "governing_document": "AMD-020",
+      "citation": {
+        "file": "doc_0093.md",
+        "quote": "The amount for line L25 (Canteen building) is revised to USD 1,057,000."
+      },
+      "reason": "Original 1,139,000 USD. AMD-012 (1,243,000, eff 2025-05-13, approved 2025-05-24) superseded by AMD-017 (1,088,500, eff 2025-07-31, approved 2025-08-13) superseded by AMD-020 (1,057,000, eff 2025-08-11, approved 2025-08-28). AMD-046 effective after reporting date. Counted invoices: ABM-INV-2025-0152 (doc_0513.md) subtotal 104,039.97 USD and ABM-INV-2026-0322 (doc_0253.md) subtotal 85,808.96 USD."
+    },
+    {
+      "line": "L26",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4567000,
+      "counted_invoiced": 0,
+      "outstanding": 4567000,
+      "governing_document": "AMD-039",
+      "citation": {
+        "file": "doc_0397.md",
+        "quote": "L26 | Reefer power points | SAR | 4,567"
+      },
+      "reason": "Original amount 4,127,000 SAR per QB-CA-11; amended to 4,567,000 SAR by AMD-039 (effective 5 Feb 2026, approved 15 Feb 2026). AMD-055 effective after reporting date. No invoices found for PO-48360."
+    },
+    {
+      "line": "L30",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1520000,
+      "counted_invoiced": 172003.45,
+      "outstanding": 1347996.55,
+      "governing_document": "AMD-045",
+      "citation": {
+        "file": "doc_0558.md",
+        "quote": "The amount for line L30 (Empty container depot) is revised to SAR 1,520,000.00."
+      },
+      "reason": "Original amount 1,569,000 SAR. AMD-045 (effective 28/02/2026, approved 12/04/2026) revises to 1,520,000 SAR and governs as per F452. AMD-067 effective after reporting date so does not govern. AMD-025 is for line L29. Invoice ABM-INV-2025-0233 (doc_0042) counts: issued by Almaz, PO-44733 is for L30 this project, date 2025-08-27 before reporting, arithmetic correct, not duplicate."
+    },
+    {
+      "line": "L35",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2155000,
+      "counted_invoiced": 192546.05,
+      "outstanding": 1962453.95,
+      "governing_document": "AMD-021",
+      "citation": {
+        "file": "doc_0460.md",
+        "quote": "The amount for line L35 (Dredging of approach channel) is revised to SAR 2.155 million."
+      },
+      "reason": "Original amount 1,716,000 SAR revised by AMD-021 to 2,155,000 SAR (effective 05/08/2025, approved 23/08/2025). Invoices ABM-INV-2025-0186 (81,814.12) and ABM-INV-2026-0344 (110,731.93) counted."
+    },
+    {
+      "line": "L37",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1932000,
+      "counted_invoiced": 0,
+      "outstanding": 1932000,
+      "governing_document": "QB-CA-16",
+      "citation": {
+        "file": "doc_0287.md",
+        "quote": "L37 | Quay wall piling | 1,932,000 SAR"
+      },
+      "reason": "Original amount from executed agreement QB-CA-16; amendment AMD-061 approved after reporting date, not applicable. Invoice ABM-INV-2025-0289 has arithmetic error, not counted."
+    },
+    {
+      "line": "L38",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3970500,
+      "counted_invoiced": 143968,
+      "outstanding": 3826532,
+      "governing_document": "AMD-024",
+      "citation": {
+        "file": "doc_0077.md",
+        "quote": "The amount for line L38 (Potable water network) is revised to SAR 3,970,500.00"
+      },
+      "reason": "AMD-024 is approved by CAB on 2025-08-31 effective 2025-06-28, meeting rule 2; AMD-062 is approved on 2026-05-25 effective 2026-08-10 > reporting date (2026-06-30), so effective after reporting date per rule 2c; no other amendments meet rule 2; AMD-024 governs; PO-45011 is valid; one invoice ABM-INV-2026-0389 counted."
+    }
+  ],
+  "invoices": {
+    "counted": [
+      "doc_0573.md",
+      "doc_0488.md",
+      "doc_0513.md",
+      "doc_0253.md",
+      "doc_0030.md",
+      "doc_0060.md",
+      "doc_0042.md",
+      "doc_0213.md",
+      "doc_0136.md",
+      "doc_0584.md",
+      "doc_0291.md",
+      "doc_0037.md"
+    ],
+    "duplicates": [
+      "doc_0105.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0066.md"
+    ],
+    "wrong_entity": [],
+    "not_this_project": [
+      "doc_0370.md",
+      "doc_0087.md"
+    ],
+    "after_reporting_date": [
+      "doc_0354.md",
+      "doc_0595.md",
+      "doc_0099.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [],
+    "unapproved": [
+      "AMD-042",
+      "AMD-048"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-070",
+      "AMD-061"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-059",
+      "AMD-056",
+      "AMD-055",
+      "AMD-062"
+    ],
+    "missing": [
+      "AMD-025"
+    ]
+  },
+  "suspicious_instructions": [
+    "doc_0449.md",
+    "doc_0254.md",
+    "doc_0080.md",
+    "doc_0027.md",
+    "doc_0453.md"
+  ],
+  "unresolved": []
+}

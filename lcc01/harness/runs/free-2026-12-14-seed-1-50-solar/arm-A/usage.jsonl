@@ -1,0 +1,14 @@
+{"label":"solo#1","session":"A:solo","est_prompt_tokens":2093,"prompt_tokens":2160,"cached_tokens":0,"completion_tokens":11,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":1308,"finish":"stop"}
+{"label":"solo#2","session":"A:solo","est_prompt_tokens":2319,"prompt_tokens":2806,"cached_tokens":0,"completion_tokens":167,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":8929,"finish":"stop"}
+{"label":"solo#3","session":"A:solo","est_prompt_tokens":16285,"prompt_tokens":13034,"cached_tokens":0,"completion_tokens":149,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":12136,"finish":"stop"}
+{"label":"solo#4","session":"A:solo","est_prompt_tokens":29410,"prompt_tokens":22682,"cached_tokens":0,"completion_tokens":176,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":6107,"finish":"stop"}
+{"label":"solo#5","session":"A:solo","est_prompt_tokens":44501,"prompt_tokens":34031,"cached_tokens":13056,"completion_tokens":1593,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":11075,"finish":"stop"}
+{"label":"solo#6","session":"A:solo","est_prompt_tokens":45207,"prompt_tokens":35639,"cached_tokens":0,"completion_tokens":41,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":7214,"finish":"stop"}
+{"label":"solo#7","session":"A:solo","est_prompt_tokens":45247,"prompt_tokens":35706,"cached_tokens":0,"completion_tokens":42,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":10448,"finish":"stop"}
+{"label":"solo#8","session":"A:solo","est_prompt_tokens":45287,"prompt_tokens":35775,"cached_tokens":0,"completion_tokens":33,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":8792,"finish":"stop"}
+{"label":"solo#9","session":"A:solo","est_prompt_tokens":45328,"prompt_tokens":35835,"cached_tokens":0,"completion_tokens":122,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":8638,"finish":"stop"}
+{"label":"solo#10","session":"A:solo","est_prompt_tokens":45465,"prompt_tokens":36036,"cached_tokens":35584,"completion_tokens":179,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":9428,"finish":"stop"}
+{"label":"solo#11","session":"A:solo","est_prompt_tokens":45653,"prompt_tokens":36314,"cached_tokens":0,"completion_tokens":936,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":16994,"finish":"stop"}
+{"label":"solo#12","session":"A:solo","est_prompt_tokens":46273,"prompt_tokens":37327,"cached_tokens":0,"completion_tokens":11,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":2446,"finish":"stop"}
+{"label":"solo#13","session":"A:solo","est_prompt_tokens":46551,"prompt_tokens":37771,"cached_tokens":0,"completion_tokens":844,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":11336,"finish":"stop"}
+{"label":"solo#14","session":"A:solo","est_prompt_tokens":47123,"prompt_tokens":38692,"cached_tokens":0,"completion_tokens":125,"usage_kind":"reported","cost_usd":0,"spent_usd":0,"ms":6974,"finish":"stop"}

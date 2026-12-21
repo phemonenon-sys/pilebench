@@ -1,0 +1,80 @@
+{
+  "harness": "lcc01-harness-1.5.0",
+  "run_id": "2026-12-18-seed-5-600-solar-D",
+  "set": "seed-5-600",
+  "final_stage": "lead",
+  "corpus_sha256": "5dcd155c16f21a828c75e716966c74b10f6c626d4439dcfc154f96a5799c8502",
+  "model": "upstage/solar-mini-4-5:free",
+  "url": "https://inference-api.nousresearch.com/v1/chat/completions",
+  "cap_usd_per_arm": 0.01,
+  "model_window": 524288,
+  "model_prices_usd_per_million": {
+    "input": 0,
+    "cached": 0,
+    "output": 0
+  },
+  "model_request_fields": {
+    "tags": [
+      "user=lcc01-harness"
+    ]
+  },
+  "model_min_interval_ms": 9000,
+  "neuralpm_sha256": "9a8fa17a2f752ad47cb3b06fd74bd4c20570b2d3c2c86f0351dee6039d6847d0",
+  "kit_frozen_sha256": "033db81c1f7ca41e15f14bb40a8fea26d0b4254e926bc8fe531bc0ba9adf616f",
+  "arms": [
+    {
+      "arm": "D",
+      "composite": 100,
+      "pass": true,
+      "submitted": false,
+      "answer": "computed",
+      "stop": null,
+      "cost_usd": 0,
+      "cost_kind": "measured",
+      "calls": 601,
+      "prompt_tokens": 868548,
+      "cached_tokens": 66048,
+      "completion_tokens": 54945,
+      "max_prompt_tokens": 2294,
+      "max_prompt_tokens_by_role": {
+        "form": 2294
+      },
+      "http_retries": 0,
+      "wall_seconds": 5429.268,
+      "case_cli_calls": 0,
+      "case_verify": null,
+      "unsupported_quotes": 0,
+      "invented_amounts": 0,
+      "hidden_text_in_prompts": false,
+      "facts_recorded": 0,
+      "facts_refused": 0,
+      "decisions": 0,
+      "bad_replies": 0,
+      "length_cuts": 0,
+      "cuts_forgiven": 0,
+      "elisions": 0,
+      "sessions_unfinished": 0,
+      "final_turns": null,
+      "line_sessions": null,
+      "lines_unwritten": null,
+      "unrouted_entries": null,
+      "list_conflicts_before_closing": null,
+      "list_conflicts_at_end": null,
+      "line_sessions_warned": null,
+      "none_refused": null,
+      "none_held_back": null,
+      "cbe_refused": null,
+      "cbe_checked": null,
+      "line_searches": null,
+      "closing_warned": null,
+      "forms_accepted": 600,
+      "forms_unaccepted": 0,
+      "form_calls": 601,
+      "form_corrections": 1,
+      "forms_reused": 0,
+      "documents": 600,
+      "ledger_rows": 600,
+      "rule_notes": 0
+    }
+  ]
+}

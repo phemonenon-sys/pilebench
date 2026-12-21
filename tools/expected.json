@@ -1,0 +1,31 @@
+{
+  "note": "What the checks in tools/ expect of this repository. A change to any value here is a change a reviewer must look at. The hashes are sha256.",
+  "kit_record_first_seven_sets_sha256": "033db81c1f7ca41e15f14bb40a8fea26d0b4254e926bc8fe531bc0ba9adf616f",
+  "harness_record_sha256": "4554e068886f2733fa619dd3915323d13f55253beb425370f232865ded3fc1b0",
+  "tests": 14,
+  "runs": 12,
+  "arm_results": 24,
+  "arm_d_ledgers": 4,
+  "sets_listed_when_the_run_ended": {
+    "dryrun-2026-12-13-seed-1-50-kimi": 3,
+    "fullrun-2026-12-13-seed-1-600-kimi": 3,
+    "free-2026-12-14-seed-1-50-solar": 3,
+    "free-2026-12-14-seed-1-600-solar": 3,
+    "paid-2026-12-14-seed-2-600-deepseek": 3,
+    "paid-2026-12-14-seed-3-600-deepseek-perline": 4,
+    "paid-2026-12-15-seed-4-600-deepseek-141": 5,
+    "2026-12-18-seed-1-50-solar-D": 5,
+    "2026-12-18-seed-1-600-solar-D": 5,
+    "2026-12-18-seed-5-600-solar-A": 7,
+    "2026-12-18-seed-5-600-solar-D": 7,
+    "2026-12-18-seed-6-600-solar-D": 7
+  },
+  "recheck_refused_score": {
+    "2026-12-18-seed-1-600-solar-D": 99.62
+  },
+  "recheck_refused_transcripts": {
+    "2026-12-18-seed-1-600-solar-D": {
+      "form-doc_0488.md.json": "1423dc01055df794b0a218f941477b7e928fd5b5242619510365e3e69f33a601"
+    }
+  }
+}

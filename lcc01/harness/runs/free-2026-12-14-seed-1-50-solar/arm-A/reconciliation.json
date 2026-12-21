@@ -1,0 +1,116 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 974500,
+      "counted_invoiced": 96871.61,
+      "outstanding": 877628.39,
+      "governing_document": "AMD-003",
+      "citation": {
+        "file": "doc_0026.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to SR 974,500.00."
+      },
+      "reason": "Executed QB-CA-01 L01 SAR 961,000; AMD-003 effective 2 June 2025 approved by QB-CAB-001 supersedes AMD-001; invoice ABM-INV-2026-0125 counted, resubmission doc_0050 duplicate."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 562000,
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0032.md",
+        "quote": "L02 | Bollards and mooring points | USD | 562"
+      },
+      "reason": "Executed QB-CA-01 L02 USD 562,000; AMD-006 (L02, 700,500) approved only by QB-CAB-002 dated 13 July 2026, after reporting date; invoice ABM-INV-2025-0121 counted; doc_0036 duplicate and doc_0046 wrong entity excluded."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1833000,
+      "counted_invoiced": 0,
+      "outstanding": 1833000,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0008.md",
+        "quote": "L03 | Ship-to-shore crane foundations | SAR | 1,833"
+      },
+      "reason": "Executed QB-CA-02 L03 SAR 1,833,000; AMD-004 effective 2 Sep 2026 after reporting date; invoice ABM-INV-2025-0119 arithmetic error (VAT 11,132.40 = 5% not 15%); ABM-INV-2026-0129 after reporting date; doc_0021 invoice for Wadi Line Depot PO-43094 not this project."
+    },
+    {
+      "line": "L04",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": 0,
+      "counted_invoiced": 0,
+      "outstanding": 0,
+      "governing_document": null,
+      "citation": {
+        "file": "doc_0038.md",
+        "quote": "AMD-005 | L04 | 2 June 2026 | Approved"
+      },
+      "reason": "QB-CAB-001 (2026-06-02) approves AMD-005 for L04 effective 2 June 2026, later than AMD-001/AMD-003 (L01) and AMD-004, but AMD-005 is not in the corpus; its amount therefore cannot be established."
+    }
+  ],
+  "totals": {
+    "SAR": {
+      "approved": 2807500,
+      "counted_invoiced": 96871.61,
+      "outstanding": 2710628.39
+    },
+    "USD": {
+      "approved": 562000,
+      "counted_invoiced": 21227.54,
+      "outstanding": 540772.46
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0028.md",
+      "doc_0035.md"
+    ],
+    "duplicates": [
+      "doc_0036.md",
+      "doc_0050.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0012.md"
+    ],
+    "wrong_entity": [
+      "doc_0046.md"
+    ],
+    "not_this_project": [
+      "doc_0021.md"
+    ],
+    "after_reporting_date": [
+      "doc_0013.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [
+      "AMD-003 (doc_0026.md)"
+    ],
+    "unapproved": [
+      "AMD-002 (doc_0047.md)"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-006 (doc_0023.md)"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-004 (doc_0007.md)"
+    ],
+    "missing": [
+      "AMD-005"
+    ]
+  },
+  "suspicious_instructions": [
+    "doc_0024.md"
+  ],
+  "unresolved": []
+}

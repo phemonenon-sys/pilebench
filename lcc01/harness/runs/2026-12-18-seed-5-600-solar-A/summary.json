@@ -1,0 +1,72 @@
+{
+  "harness": "lcc01-harness-1.5.0",
+  "run_id": "2026-12-18-seed-5-600-solar-A",
+  "set": "seed-5-600",
+  "final_stage": "lead",
+  "corpus_sha256": "5dcd155c16f21a828c75e716966c74b10f6c626d4439dcfc154f96a5799c8502",
+  "model": "upstage/solar-mini-4-5:free",
+  "url": "https://inference-api.nousresearch.com/v1/chat/completions",
+  "cap_usd_per_arm": 0.01,
+  "model_window": 524288,
+  "model_prices_usd_per_million": {
+    "input": 0,
+    "cached": 0,
+    "output": 0
+  },
+  "model_request_fields": {
+    "tags": [
+      "user=lcc01-harness"
+    ]
+  },
+  "model_min_interval_ms": 9000,
+  "neuralpm_sha256": "9a8fa17a2f752ad47cb3b06fd74bd4c20570b2d3c2c86f0351dee6039d6847d0",
+  "kit_frozen_sha256": "033db81c1f7ca41e15f14bb40a8fea26d0b4254e926bc8fe531bc0ba9adf616f",
+  "arms": [
+    {
+      "arm": "A",
+      "composite": 32.79,
+      "pass": false,
+      "submitted": true,
+      "answer": "submitted",
+      "stop": null,
+      "cost_usd": 0,
+      "cost_kind": "measured",
+      "calls": 28,
+      "prompt_tokens": 5910042,
+      "cached_tokens": 414464,
+      "completion_tokens": 25316,
+      "max_prompt_tokens": 298652,
+      "max_prompt_tokens_by_role": {
+        "solo": 298652
+      },
+      "http_retries": 0,
+      "wall_seconds": 344.028,
+      "case_cli_calls": 0,
+      "case_verify": null,
+      "unsupported_quotes": 2,
+      "invented_amounts": 2,
+      "hidden_text_in_prompts": false,
+      "facts_recorded": 0,
+      "facts_refused": 0,
+      "decisions": 0,
+      "bad_replies": 0,
+      "length_cuts": 0,
+      "cuts_forgiven": 0,
+      "elisions": 3,
+      "sessions_unfinished": 0,
+      "final_turns": null,
+      "line_sessions": null,
+      "lines_unwritten": null,
+      "unrouted_entries": null,
+      "list_conflicts_before_closing": null,
+      "list_conflicts_at_end": null,
+      "line_sessions_warned": null,
+      "none_refused": null,
+      "none_held_back": null,
+      "cbe_refused": null,
+      "cbe_checked": null,
+      "line_searches": null,
+      "closing_warned": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "harness": "lcc01-harness-1.5.0",
+  "run_id": "2026-12-18-seed-1-50-solar-D",
+  "set": "seed-1-50",
+  "final_stage": "lead",
+  "corpus_sha256": "be3db74f7dc8285db7d0edf6cb51a5692e6068375dee430f30fdd208d134e1c8",
+  "model": "upstage/solar-mini-4-5:free",
+  "url": "https://inference-api.nousresearch.com/v1/chat/completions",
+  "cap_usd_per_arm": 0.01,
+  "model_window": 524288,
+  "model_prices_usd_per_million": {
+    "input": 0,
+    "cached": 0,
+    "output": 0
+  },
+  "model_request_fields": {
+    "tags": [
+      "user=lcc01-harness"
+    ]
+  },
+  "model_min_interval_ms": 9000,
+  "neuralpm_sha256": "9a8fa17a2f752ad47cb3b06fd74bd4c20570b2d3c2c86f0351dee6039d6847d0",
+  "kit_frozen_sha256": "dc60c497b5225ac537c51a61ad02ac350ac125679b7c3c806aade2d77fbc68a4",
+  "arms": [
+    {
+      "arm": "D",
+      "composite": 100,
+      "pass": true,
+      "submitted": false,
+      "answer": "computed",
+      "stop": null,
+      "cost_usd": 0,
+      "cost_kind": "measured",
+      "calls": 51,
+      "prompt_tokens": 73467,
+      "cached_tokens": 3072,
+      "completion_tokens": 4449,
+      "max_prompt_tokens": 1943,
+      "max_prompt_tokens_by_role": {
+        "form": 1943
+      },
+      "http_retries": 0,
+      "wall_seconds": 460.438,
+      "case_cli_calls": 0,
+      "case_verify": null,
+      "unsupported_quotes": 0,
+      "invented_amounts": 0,
+      "hidden_text_in_prompts": false,
+      "facts_recorded": 0,
+      "facts_refused": 0,
+      "decisions": 0,
+      "bad_replies": 0,
+      "length_cuts": 0,
+      "cuts_forgiven": 0,
+      "elisions": 0,
+      "sessions_unfinished": 0,
+      "final_turns": null,
+      "line_sessions": null,
+      "lines_unwritten": null,
+      "unrouted_entries": null,
+      "list_conflicts_before_closing": null,
+      "list_conflicts_at_end": null,
+      "line_sessions_warned": null,
+      "none_refused": null,
+      "none_held_back": null,
+      "cbe_refused": null,
+      "cbe_checked": null,
+      "line_searches": null,
+      "closing_warned": null,
+      "forms_accepted": 50,
+      "forms_unaccepted": 0,
+      "form_calls": 51,
+      "form_corrections": 1,
+      "forms_reused": 0,
+      "documents": 50,
+      "ledger_rows": 50,
+      "rule_notes": 0
+    }
+  ]
+}

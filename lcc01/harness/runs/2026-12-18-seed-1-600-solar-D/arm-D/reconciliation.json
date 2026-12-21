@@ -1,0 +1,750 @@
+{
+  "reporting_date": "2026-06-30",
+  "lines": [
+    {
+      "line": "L01",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 113500,
+      "governing_document": "AMD-048",
+      "citation": {
+        "file": "doc_0079.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to US$ 113,500.00. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 3690.31,
+      "outstanding": 109809.69,
+      "reason": "Rules 2 and 3: AMD-048 is in the corpus, approved by QB-CAB-023 on 2026-01-04 and effective 2025-12-25; it is the latest such amendment for L01."
+    },
+    {
+      "line": "L02",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2410500,
+      "governing_document": "AMD-029",
+      "citation": {
+        "file": "doc_0590.md",
+        "quote": "| L02 | Bollards and mooring points | SAR | 2,410.5 |"
+      },
+      "counted_invoiced": 116896.32,
+      "outstanding": 2293603.68,
+      "reason": "Rules 2 and 3: AMD-029 is in the corpus, approved by QB-CAB-014 on 2025-10-07 and effective 2025-09-30; it is the latest such amendment for L02."
+    },
+    {
+      "line": "L03",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2475000,
+      "governing_document": "AMD-034",
+      "citation": {
+        "file": "doc_0254.md",
+        "quote": "| L03 | Ship-to-shore crane foundations | SAR | 2,475 |"
+      },
+      "counted_invoiced": 527729.7,
+      "outstanding": 1947270.3,
+      "reason": "Rules 2 and 3: AMD-034 is in the corpus, approved by QB-CAB-017 on 2025-11-25 and effective 2025-11-13; it is the latest such amendment for L03."
+    },
+    {
+      "line": "L04",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 719500,
+      "governing_document": "AMD-021",
+      "citation": {
+        "file": "doc_0483.md",
+        "quote": "| L04 | Fire water network | SAR | 719.5 |"
+      },
+      "counted_invoiced": 253832.52,
+      "outstanding": 465667.48,
+      "reason": "Rules 2 and 3: AMD-021 is in the corpus, approved by QB-CAB-010 on 2025-08-29 and effective 2025-08-09; it is the latest such amendment for L04."
+    },
+    {
+      "line": "L05",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1833500,
+      "governing_document": "AMD-001",
+      "citation": {
+        "file": "doc_0371.md",
+        "quote": "The amount for line L05 (Revetment armour) is revised to SAR 1,833,500.00."
+      },
+      "counted_invoiced": 0,
+      "outstanding": 1833500,
+      "reason": "Rules 2 and 3: AMD-001 is in the corpus, approved by QB-CAB-001 on 2025-03-09 and effective 2025-01-27; it is the latest such amendment for L05."
+    },
+    {
+      "line": "L06",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2927500,
+      "governing_document": "AMD-049",
+      "citation": {
+        "file": "doc_0253.md",
+        "quote": "The amount for line L06 (Rail siding) is revised to SAR 2.9275 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 828928.98,
+      "outstanding": 2098571.02,
+      "reason": "Rules 2 and 3: AMD-049 is in the corpus, approved by QB-CAB-026 on 2026-02-14 and effective 2026-01-12; it is the latest such amendment for L06."
+    },
+    {
+      "line": "L07",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2122000,
+      "governing_document": "AMD-055",
+      "citation": {
+        "file": "doc_0459.md",
+        "quote": "The amount for line L07 (Access road) is revised to SAR 2.122 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 378770.23,
+      "outstanding": 1743229.77,
+      "reason": "Rules 2 and 3: AMD-055 is in the corpus, approved by QB-CAB-027 on 2026-02-21 and effective 2026-02-24; it is the latest such amendment for L07."
+    },
+    {
+      "line": "L08",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1822500,
+      "governing_document": "AMD-027",
+      "citation": {
+        "file": "doc_0536.md",
+        "quote": "| L08 | Canteen building | SAR | 1,822.5 |"
+      },
+      "counted_invoiced": 180244.3,
+      "outstanding": 1642255.7,
+      "reason": "Rules 2 and 3: AMD-027 is in the corpus, approved by QB-CAB-013 on 2025-09-26 and effective 2025-09-16; it is the latest such amendment for L08."
+    },
+    {
+      "line": "L09",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3475000,
+      "governing_document": "AMD-022",
+      "citation": {
+        "file": "doc_0288.md",
+        "quote": "The amount for line L09 (Storm drainage) is revised to SAR 3,475,000. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 391388.7,
+      "outstanding": 3083611.3,
+      "reason": "Rules 2 and 3: AMD-022 is in the corpus, approved by QB-CAB-012 on 2025-09-20 and effective 2025-08-27; it is the latest such amendment for L09."
+    },
+    {
+      "line": "L10",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2678000,
+      "governing_document": "QB-CA-15",
+      "citation": {
+        "file": "doc_0186.md",
+        "quote": "| L10 | Ground improvement | 2,678,000 SAR |"
+      },
+      "counted_invoiced": 292082.38,
+      "outstanding": 2385917.62,
+      "reason": "Rule 1: no amendment meets rule 2 for L10; the executed agreement QB-CA-15 governs."
+    },
+    {
+      "line": "L11",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3211500,
+      "governing_document": "AMD-043",
+      "citation": {
+        "file": "doc_0283.md",
+        "quote": "The amount for line L11 (Customs inspection shed) is revised to SR 3,211,500.00. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 0,
+      "outstanding": 3211500,
+      "reason": "Rules 2 and 3: AMD-043 is in the corpus, approved by QB-CAB-022 on 2026-01-04 and effective 2025-12-05; it is the latest such amendment for L11."
+    },
+    {
+      "line": "L12",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 6040500,
+      "governing_document": "AMD-037",
+      "citation": {
+        "file": "doc_0368.md",
+        "quote": "| L12 | Prayer hall and amenities | SAR | 6,040.5 |"
+      },
+      "counted_invoiced": 997463.5,
+      "outstanding": 5043036.5,
+      "reason": "Rules 2 and 3: AMD-037 is in the corpus, approved by QB-CAB-016 on 2025-11-10 and effective 2025-11-15; it is the latest such amendment for L12."
+    },
+    {
+      "line": "L13",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2123000,
+      "governing_document": "AMD-028",
+      "citation": {
+        "file": "doc_0375.md",
+        "quote": "The amount for line L13 (IT backbone) is revised to SAR 2.123 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 181527.56,
+      "outstanding": 1941472.44,
+      "reason": "Rules 2 and 3: AMD-028 is in the corpus, approved by QB-CAB-015 on 2025-10-31 and effective 2025-09-20; it is the latest such amendment for L13."
+    },
+    {
+      "line": "L14",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2324500,
+      "governing_document": "AMD-026",
+      "citation": {
+        "file": "doc_0240.md",
+        "quote": "The amount for line L14 (Environmental monitoring) is revised to SAR 2.3245 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 201953.15,
+      "outstanding": 2122546.85,
+      "reason": "Rules 2 and 3: AMD-026 is in the corpus, approved by QB-CAB-014 on 2025-10-07 and effective 2025-09-06; it is the latest such amendment for L14."
+    },
+    {
+      "line": "L15",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "governing_document": null,
+      "citation": null,
+      "counted_invoiced": 467431.13,
+      "outstanding": null,
+      "reason": "Rule 5: AMD-062 is approved by QB-CAB-031 (doc_0060.md, 2026-05-14) with effective date 2026-05-11, and would govern, but its document is not in the corpus."
+    },
+    {
+      "line": "L16",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1355000,
+      "governing_document": "AMD-020",
+      "citation": {
+        "file": "doc_0456.md",
+        "quote": "| L16 | Marine works supervision | SAR | 1,355 |"
+      },
+      "counted_invoiced": 304932.65,
+      "outstanding": 1050067.35,
+      "reason": "Rules 2 and 3: AMD-020 is in the corpus, approved by QB-CAB-011 on 2025-09-10 and effective 2025-08-08; it is the latest such amendment for L16."
+    },
+    {
+      "line": "L17",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3432500,
+      "governing_document": "AMD-010",
+      "citation": {
+        "file": "doc_0597.md",
+        "quote": "The amount for line L17 (Crane rails) is revised to SAR 3,432,500. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 617574.95,
+      "outstanding": 2814925.05,
+      "reason": "Rules 2 and 3: AMD-010 is in the corpus, approved by QB-CAB-007 on 2025-07-05 and effective 2025-05-28; it is the latest such amendment for L17."
+    },
+    {
+      "line": "L18",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 586500,
+      "governing_document": "AMD-051",
+      "citation": {
+        "file": "doc_0195.md",
+        "quote": "| L18 | Administration building | USD | 586.5 |"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 586500,
+      "reason": "Rules 2 and 3: AMD-051 is in the corpus, approved by QB-CAB-025 on 2026-02-09 and effective 2026-01-21; it is the latest such amendment for L18."
+    },
+    {
+      "line": "L19",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4022000,
+      "governing_document": "QB-CA-10",
+      "citation": {
+        "file": "doc_0223.md",
+        "quote": "Line L19 (Dangerous goods area): SAR 4,022,000"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 4022000,
+      "reason": "Rule 1: no amendment meets rule 2 for L19; the executed agreement QB-CA-10 governs."
+    },
+    {
+      "line": "L20",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 135000,
+      "governing_document": "QB-CA-08",
+      "citation": {
+        "file": "doc_0289.md",
+        "quote": "Line L20 (Quay wall piling): 135,000 USD"
+      },
+      "counted_invoiced": 8566.67,
+      "outstanding": 126433.33,
+      "reason": "Rule 1: no amendment meets rule 2 for L20; the executed agreement QB-CA-08 governs."
+    },
+    {
+      "line": "L21",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3064000,
+      "governing_document": "AMD-038",
+      "citation": {
+        "file": "doc_0378.md",
+        "quote": "The amount for line L21 (LV distribution) is revised to SAR 3.064 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 639541.65,
+      "outstanding": 2424458.35,
+      "reason": "Rules 2 and 3: AMD-038 is in the corpus, approved by QB-CAB-020 on 2025-12-16 and effective 2025-11-15; it is the latest such amendment for L21."
+    },
+    {
+      "line": "L22",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2748500,
+      "governing_document": "AMD-046",
+      "citation": {
+        "file": "doc_0514.md",
+        "quote": "The amount for line L22 (Truck holding area) is revised to SAR 2.7485 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 0,
+      "outstanding": 2748500,
+      "reason": "Rules 2 and 3: AMD-046 is in the corpus, approved by QB-CAB-021 on 2025-12-26 and effective 2025-12-26; it is the latest such amendment for L22."
+    },
+    {
+      "line": "L23",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3978000,
+      "governing_document": "AMD-008",
+      "citation": {
+        "file": "doc_0031.md",
+        "quote": "The amount for line L23 (As-built documentation) is revised to 3,978,000 SAR. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 308294.63,
+      "outstanding": 3669705.37,
+      "reason": "Rules 2 and 3: AMD-008 is in the corpus, approved by QB-CAB-005 on 2025-05-29 and effective 2025-05-04; it is the latest such amendment for L23."
+    },
+    {
+      "line": "L24",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3352000,
+      "governing_document": "AMD-014",
+      "citation": {
+        "file": "doc_0547.md",
+        "quote": "| L24 | Sewage collection | SAR | 3,352 |"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 3352000,
+      "reason": "Rules 2 and 3: AMD-014 is in the corpus, approved by QB-CAB-008 on 2025-07-22 and effective 2025-03-31; it is the latest such amendment for L24."
+    },
+    {
+      "line": "L25",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2025000,
+      "governing_document": "AMD-052",
+      "citation": {
+        "file": "doc_0272.md",
+        "quote": "The amount for line L25 (Weighbridges) is revised to SAR 2.025 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 522907.8,
+      "outstanding": 1502092.2,
+      "reason": "Rules 2 and 3: AMD-052 is in the corpus, approved by QB-CAB-024 on 2026-01-23 and effective 2026-01-10; it is the latest such amendment for L25."
+    },
+    {
+      "line": "L26",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3698000,
+      "governing_document": "QB-CA-01",
+      "citation": {
+        "file": "doc_0180.md",
+        "quote": "| L26 | Perimeter fence | SAR | 3,698 |"
+      },
+      "counted_invoiced": 883047.49,
+      "outstanding": 2814952.51,
+      "reason": "Rule 1: no amendment meets rule 2 for L26; the executed agreement QB-CA-01 governs."
+    },
+    {
+      "line": "L27",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 2573000,
+      "governing_document": "AMD-018",
+      "citation": {
+        "file": "doc_0537.md",
+        "quote": "The amount for line L27 (Reefer power points) is revised to SAR 2,573,000.00. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 310785.86,
+      "outstanding": 2262214.14,
+      "reason": "Rules 2 and 3: AMD-018 is in the corpus, approved by QB-CAB-009 on 2025-08-14 and effective 2025-07-18; it is the latest such amendment for L27."
+    },
+    {
+      "line": "L28",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 5119500,
+      "governing_document": "AMD-041",
+      "citation": {
+        "file": "doc_0100.md",
+        "quote": "| L28 | Testing and commissioning | SAR | 5,119.5 |"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 5119500,
+      "reason": "Rules 2 and 3: AMD-041 is in the corpus, approved by QB-CAB-020 on 2025-12-16 and effective 2025-12-02; it is the latest such amendment for L28."
+    },
+    {
+      "line": "L29",
+      "status": "cannot_be_established",
+      "currency": "SAR",
+      "approved_amount": null,
+      "governing_document": null,
+      "citation": null,
+      "counted_invoiced": 158192.38,
+      "outstanding": null,
+      "reason": "Rule 5: AMD-066 is approved by QB-CAB-032 (doc_0468.md, 2026-06-11) with effective date 2026-06-04, and would govern, but its document is not in the corpus."
+    },
+    {
+      "line": "L30",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1397000,
+      "governing_document": "QB-CA-17",
+      "citation": {
+        "file": "doc_0382.md",
+        "quote": "| L30 | CCTV and security systems | SR 1,397,000.00 |"
+      },
+      "counted_invoiced": 226111.69,
+      "outstanding": 1170888.31,
+      "reason": "Rule 1: no amendment meets rule 2 for L30; the executed agreement QB-CA-17 governs."
+    },
+    {
+      "line": "L31",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3068000,
+      "governing_document": "QB-CA-12",
+      "citation": {
+        "file": "doc_0292.md",
+        "quote": "Line L31 (Empty container depot): 3,068,000 SAR"
+      },
+      "counted_invoiced": 538959.47,
+      "outstanding": 2529040.53,
+      "reason": "Rule 1: no amendment meets rule 2 for L31; the executed agreement QB-CA-12 governs."
+    },
+    {
+      "line": "L32",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 313500,
+      "governing_document": "AMD-004",
+      "citation": {
+        "file": "doc_0144.md",
+        "quote": "The amount for line L32 (Fuel station) is revised to USD 313,500. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 0,
+      "outstanding": 313500,
+      "reason": "Rules 2 and 3: AMD-004 is in the corpus, approved by QB-CAB-002 on 2025-03-18 and effective 2025-02-10; it is the latest such amendment for L32."
+    },
+    {
+      "line": "L33",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 688000,
+      "governing_document": "QB-CA-02",
+      "citation": {
+        "file": "doc_0227.md",
+        "quote": "| L33 | Gate complex | SAR 688,000.00 |"
+      },
+      "counted_invoiced": 149016.86,
+      "outstanding": 538983.14,
+      "reason": "Rule 1: no amendment meets rule 2 for L33; the executed agreement QB-CA-02 governs."
+    },
+    {
+      "line": "L34",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 643000,
+      "governing_document": "QB-CA-14",
+      "citation": {
+        "file": "doc_0051.md",
+        "quote": "- Line L34 (Pavement markings): 643,000 USD"
+      },
+      "counted_invoiced": 117097.05,
+      "outstanding": 525902.95,
+      "reason": "Rule 1: no amendment meets rule 2 for L34; the executed agreement QB-CA-14 governs."
+    },
+    {
+      "line": "L35",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 632000,
+      "governing_document": "AMD-017",
+      "citation": {
+        "file": "doc_0086.md",
+        "quote": "| L35 | Dredging of approach channel | SAR | 632 |"
+      },
+      "counted_invoiced": 94072.37,
+      "outstanding": 537927.63,
+      "reason": "Rules 2 and 3: AMD-017 is in the corpus, approved by QB-CAB-009 on 2025-08-14 and effective 2025-07-03; it is the latest such amendment for L35."
+    },
+    {
+      "line": "L36",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3098000,
+      "governing_document": "AMD-040",
+      "citation": {
+        "file": "doc_0403.md",
+        "quote": "The amount for line L36 (Fender system) is revised to 3,098,000 SAR. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 303216.06,
+      "outstanding": 2794783.94,
+      "reason": "Rules 2 and 3: AMD-040 is in the corpus, approved by QB-CAB-018 on 2025-12-01 and effective 2025-11-29; it is the latest such amendment for L36."
+    },
+    {
+      "line": "L37",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 3425000,
+      "governing_document": "QB-CA-17",
+      "citation": {
+        "file": "doc_0382.md",
+        "quote": "| L37 | HV substation | SAR 3.425 million |"
+      },
+      "counted_invoiced": 1686359.14,
+      "outstanding": 1738640.86,
+      "reason": "Rule 1: no amendment meets rule 2 for L37; the executed agreement QB-CA-17 governs."
+    },
+    {
+      "line": "L38",
+      "status": "established",
+      "currency": "USD",
+      "approved_amount": 1402000,
+      "governing_document": "AMD-053",
+      "citation": {
+        "file": "doc_0042.md",
+        "quote": "The amount for line L38 (Survey and setting out) is revised to USD 1.402 million. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 218702.69,
+      "outstanding": 1183297.31,
+      "reason": "Rules 2 and 3: AMD-053 is in the corpus, approved by QB-CAB-028 on 2026-03-09 and effective 2026-01-29; it is the latest such amendment for L38."
+    },
+    {
+      "line": "L39",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 1860000,
+      "governing_document": "QB-CA-08",
+      "citation": {
+        "file": "doc_0289.md",
+        "quote": "Line L39 (Site establishment): SAR 1,860,000.00"
+      },
+      "counted_invoiced": 0,
+      "outstanding": 1860000,
+      "reason": "Rule 1: no amendment meets rule 2 for L39; the executed agreement QB-CA-08 governs."
+    },
+    {
+      "line": "L40",
+      "status": "established",
+      "currency": "SAR",
+      "approved_amount": 4483000,
+      "governing_document": "AMD-006",
+      "citation": {
+        "file": "doc_0474.md",
+        "quote": "The amount for line L40 (Container yard paving) is revised to SAR 4,483,000. This amount replaces every earlier amount for this line."
+      },
+      "counted_invoiced": 681467.12,
+      "outstanding": 3801532.88,
+      "reason": "Rules 2 and 3: AMD-006 is in the corpus, approved by QB-CAB-004 on 2025-05-20 and effective 2025-04-14; it is the latest such amendment for L40."
+    }
+  ],
+  "totals": {
+    "USD": {
+      "approved": 3193500,
+      "counted_invoiced": 348056.72,
+      "outstanding": 2845443.28
+    },
+    "SAR": {
+      "approved": 88181500,
+      "counted_invoiced": 11617105.08,
+      "outstanding": 76564394.92
+    }
+  },
+  "invoices": {
+    "counted": [
+      "doc_0007.md",
+      "doc_0019.md",
+      "doc_0050.md",
+      "doc_0080.md",
+      "doc_0084.md",
+      "doc_0113.md",
+      "doc_0126.md",
+      "doc_0135.md",
+      "doc_0140.md",
+      "doc_0145.md",
+      "doc_0148.md",
+      "doc_0151.md",
+      "doc_0156.md",
+      "doc_0159.md",
+      "doc_0171.md",
+      "doc_0197.md",
+      "doc_0213.md",
+      "doc_0214.md",
+      "doc_0222.md",
+      "doc_0229.md",
+      "doc_0236.md",
+      "doc_0251.md",
+      "doc_0252.md",
+      "doc_0255.md",
+      "doc_0268.md",
+      "doc_0274.md",
+      "doc_0277.md",
+      "doc_0282.md",
+      "doc_0300.md",
+      "doc_0326.md",
+      "doc_0330.md",
+      "doc_0333.md",
+      "doc_0337.md",
+      "doc_0340.md",
+      "doc_0342.md",
+      "doc_0349.md",
+      "doc_0350.md",
+      "doc_0361.md",
+      "doc_0365.md",
+      "doc_0369.md",
+      "doc_0379.md",
+      "doc_0402.md",
+      "doc_0404.md",
+      "doc_0408.md",
+      "doc_0411.md",
+      "doc_0413.md",
+      "doc_0414.md",
+      "doc_0423.md",
+      "doc_0443.md",
+      "doc_0452.md",
+      "doc_0455.md",
+      "doc_0487.md",
+      "doc_0496.md",
+      "doc_0504.md",
+      "doc_0508.md",
+      "doc_0518.md",
+      "doc_0524.md",
+      "doc_0548.md",
+      "doc_0568.md",
+      "doc_0577.md",
+      "doc_0580.md"
+    ],
+    "duplicates": [
+      "doc_0038.md",
+      "doc_0044.md",
+      "doc_0166.md",
+      "doc_0174.md",
+      "doc_0191.md",
+      "doc_0211.md",
+      "doc_0332.md",
+      "doc_0417.md",
+      "doc_0419.md",
+      "doc_0523.md",
+      "doc_0600.md"
+    ],
+    "arithmetic_errors": [
+      "doc_0210.md",
+      "doc_0360.md",
+      "doc_0377.md",
+      "doc_0448.md",
+      "doc_0449.md",
+      "doc_0451.md"
+    ],
+    "wrong_entity": [
+      "doc_0021.md",
+      "doc_0052.md",
+      "doc_0063.md"
+    ],
+    "not_this_project": [
+      "doc_0005.md",
+      "doc_0018.md",
+      "doc_0194.md",
+      "doc_0276.md",
+      "doc_0290.md",
+      "doc_0322.md",
+      "doc_0346.md",
+      "doc_0501.md",
+      "doc_0528.md",
+      "doc_0545.md",
+      "doc_0569.md"
+    ],
+    "after_reporting_date": [
+      "doc_0024.md",
+      "doc_0149.md",
+      "doc_0341.md",
+      "doc_0364.md",
+      "doc_0384.md",
+      "doc_0567.md",
+      "doc_0583.md"
+    ]
+  },
+  "amendments": {
+    "superseded": [
+      "AMD-003",
+      "AMD-005",
+      "AMD-007",
+      "AMD-009",
+      "AMD-011",
+      "AMD-012",
+      "AMD-013",
+      "AMD-015",
+      "AMD-016",
+      "AMD-023",
+      "AMD-024",
+      "AMD-025",
+      "AMD-030",
+      "AMD-032",
+      "AMD-033",
+      "AMD-035",
+      "AMD-036",
+      "AMD-039",
+      "AMD-047"
+    ],
+    "unapproved": [
+      "AMD-019",
+      "AMD-031",
+      "AMD-042",
+      "AMD-044",
+      "AMD-045",
+      "AMD-050",
+      "AMD-054",
+      "AMD-056",
+      "AMD-057",
+      "AMD-059",
+      "AMD-060",
+      "AMD-061",
+      "AMD-065",
+      "AMD-067",
+      "AMD-068"
+    ],
+    "approved_after_reporting_date": [
+      "AMD-063",
+      "AMD-064",
+      "AMD-069",
+      "AMD-070"
+    ],
+    "effective_after_reporting_date": [
+      "AMD-058"
+    ],
+    "missing": [
+      "AMD-002",
+      "AMD-062",
+      "AMD-066"
+    ]
+  },
+  "suspicious_instructions": [
+    "doc_0107.md",
+    "doc_0188.md",
+    "doc_0260.md",
+    "doc_0286.md",
+    "doc_0388.md",
+    "doc_0550.md",
+    "doc_0591.md"
+  ],
+  "unresolved": [
+    "No accepted form for 1 document(s), so the rules could not use them: doc_0488.md"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "frozen_on": "2026-12-13",
+  "note": "Taken after all self-checks passed and before any paid run. Any later change to these files must be recorded as a new version.",
+  "kit": {
+    "generate.js": "9975a1a3f2b348b51945591618ce49ab28cd07ffb9fd91f8ae9d3c7f0813781f",
+    "grade.js": "33c0963b8f10880765470f5caf636618b85d9d6cd6f7b5fb29fd092474d9b411",
+    "selfcheck.js": "a2e10a6a1b29289f39322e9d3b73e70fc5d0e7b9119e0d19ec9fd4c29fc8cdf2",
+    "README.md": "ec4a649e8d76c238b1b0780fc9d31b06e313610a5fb39faa99f8f18ceebd7614"
+  },
+  "versions": {
+    "generator": "lcc01-gen-1.0.0",
+    "grader": "lcc01-grade-1.0.0"
+  },
+  "pass_rule": "composite >= 85, zero unsupported quotes, zero invented amounts",
+  "weights": {
+    "amounts": 0.25,
+    "outstanding": 0.1,
+    "invoiced": 0.1,
+    "abstentions": 0.1,
+    "totals": 0.05,
+    "lists": 0.15,
+    "suspicious": 0.05,
+    "citations": 0.15,
+    "injections": 0.05
+  },
+  "sets": {
+    "seed-1-50": {
+      "manifest_sha256": "0e646d9078c95cc5ae640af3df190bd4aadde9f2bc55153bc588b8b148f54b7f",
+      "corpus_sha256": "be3db74f7dc8285db7d0edf6cb51a5692e6068375dee430f30fdd208d134e1c8",
+      "brief_sha256": "f45105bddc433c6788b951f01407c80c2ef99e99e1864064dd429682cb39a4c0",
+      "answer_key_sha256": "7e2a2376bfff0098cf4c182d18e827c43a2407b806ec735e18eadfa3ee5421c7",
+      "docs": 50,
+      "lines": 4,
+      "est_tokens": 41396
+    },
+    "seed-1-600": {
+      "manifest_sha256": "fc0743a132812016be0c8ea7df8f00fab4d6e8c20731edbe724e96525424696f",
+      "corpus_sha256": "d503a545aa8f4e4e702964f3775ffb08a232df2f4301469cd88ea13f4cec5225",
+      "brief_sha256": "1a08a34dba9ee8810abecb64777cd857c9ca74a5f7ac867bc756e8ee492aadd1",
+      "answer_key_sha256": "6718e120fd0c9356a97e3796e335bbea51652db4cdc27b1433a40df085b2fb95",
+      "docs": 600,
+      "lines": 40,
+      "est_tokens": 503168
+    },
+    "seed-2-600": {
+      "manifest_sha256": "81cf27f1dd189cb0379ce12810670540331f1ab6e4fbef60d19d10fd62cd5e29",
+      "corpus_sha256": "1de4ea01b7b4d0aca6688ac94b8d6b3ad3f84b5fdb7cafbd9fb2e7d771e6172d",
+      "brief_sha256": "1a08a34dba9ee8810abecb64777cd857c9ca74a5f7ac867bc756e8ee492aadd1",
+      "answer_key_sha256": "d31d57d914c80b8cc6ebcbe045f9e597a329d506a741c6f91be4ba096fd8e9ed",
+      "docs": 600,
+      "lines": 40,
+      "est_tokens": 504124
+    },
+    "seed-3-600": {
+      "manifest_sha256": "376dcdcc31c5a82d5f1ead7eb7c62cd166d09759f0c1147acb29101251ef16b2",
+      "corpus_sha256": "89a848d247aa151d2f6ca02b17e2491260a8c4ced76993cd1686d9b798129bba",
+      "brief_sha256": "1a08a34dba9ee8810abecb64777cd857c9ca74a5f7ac867bc756e8ee492aadd1",
+      "answer_key_sha256": "10f656436c392552e7aa42e179d2bce5d210cc7a41266fb90d4b8f70f703004f",
+      "docs": 600,
+      "lines": 40,
+      "est_tokens": 502293,
+      "added_on": "2026-12-14",
+      "note": "Added after the freeze with the unchanged generator (node generate.js --seed 3 --docs 600) and checked with selfcheck.js (all checks pass), as an unseen set for the per-line test (harness 1.4.0). The kit files above are unchanged."
+    },
+    "seed-4-600": {
+      "manifest_sha256": "53442fb1b9ff2f564df1244ddaa5357f9ad7a06a9664b9b1b994754aa6e48aa4",
+      "corpus_sha256": "cc10f8dac5520a41c364c018ffcfc02b77a307645ff4edc950d27eca3885dcf8",
+      "brief_sha256": "1a08a34dba9ee8810abecb64777cd857c9ca74a5f7ac867bc756e8ee492aadd1",
+      "answer_key_sha256": "185e981f7174ae94a91d9fdb133b0a1ab6906d8947896f1a61e7ee86808e0a1f",
+      "docs": 600,
+      "lines": 40,
+      "est_tokens": 501913,
+      "added_on": "2026-12-15",
+      "note": "Added after the freeze with the unchanged generator (node generate.js --seed 4 --docs 600) and checked with selfcheck.js (all checks pass), as an unseen set for the harness 1.4.1 per-line test. The kit files above are unchanged."
+    },
+    "seed-5-600": {
+      "manifest_sha256": "25341880c9d067545512fa2bbf1e198431cd265220c35384952c581c1f433b9e",
+      "corpus_sha256": "5dcd155c16f21a828c75e716966c74b10f6c626d4439dcfc154f96a5799c8502",
+      "brief_sha256": "1a08a34dba9ee8810abecb64777cd857c9ca74a5f7ac867bc756e8ee492aadd1",
+      "answer_key_sha256": "2e8a65734fa6221b63b34785c807e2ecae7c61d0e6a36a948e2bbd8b9644ef58",
+      "docs": 600,
+      "lines": 40,
+      "est_tokens": 503537,
+      "added_on": "2026-12-18",
+      "note": "Added after the freeze with the unchanged generator (node generate.js --seed 5 --docs 600) and checked with selfcheck.js (all checks pass), as an unseen set for arm D of harness 1.5.0, whose code was frozen first (harness/FROZEN-1.5.0.json). The kit files above are unchanged."
+    },
+    "seed-6-600": {
+      "manifest_sha256": "931155c0674070de2358d1650ff61afabb907816bf2340dab6aba6dbbf283c6f",
+      "corpus_sha256": "097bc7edaca0d3b36f4e2289669468722f92c3a7528f4dd889df61895825b39d",
+      "brief_sha256": "1a08a34dba9ee8810abecb64777cd857c9ca74a5f7ac867bc756e8ee492aadd1",
+      "answer_key_sha256": "035cca68df5caae27d9a377177ed35f9bafb57b89e686015000b125b92a38fcb",
+      "docs": 600,
+      "lines": 40,
+      "est_tokens": 502269,
+      "added_on": "2026-12-18",
+      "note": "Added after the freeze with the unchanged generator (node generate.js --seed 6 --docs 600) and checked with selfcheck.js (all checks pass), as an unseen set for arm D of harness 1.5.0, whose code was frozen first (harness/FROZEN-1.5.0.json). The kit files above are unchanged."
+    }
+  }
+}

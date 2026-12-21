@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+  <title id="t">PileBench</title>
+  <desc id="d">Can your AI get through a pile of 600 documents? On set seed-5-600 the same free model scored 32.79 doing the whole pile in one conversation, and 100 with one form per document and rules in code. A program with no model also scores 100.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#14203d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g transform="translate(0 70)">
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="72" y="92" font-size="17" font-weight="600" letter-spacing="3" fill="#f5b041">OPEN BENCHMARK · TEST LCC-01</text>
+    <text x="68" y="184" font-size="92" font-weight="700" fill="#ffffff" letter-spacing="-1">PileBench</text>
+    <text x="72" y="234" font-size="27" fill="#dbe4f0">Can your AI get through a pile of 600 documents?</text>
+    <text x="72" y="270" font-size="18" fill="#94a3b8">Contract reconciliation · 40 lines · 10 rules · traps and planted AI instructions</text>
+    <!-- a small pile of sheets -->
+    <g transform="translate(72 302)">
+      <g fill="#1f2a44" stroke="#3b4a6b" stroke-width="1.5">
+        <rect x="16" y="0" width="58" height="74" rx="5" transform="rotate(-9 45 37)"/>
+        <rect x="10" y="2" width="58" height="74" rx="5" transform="rotate(-4 39 39)"/>
+        <rect x="6" y="4" width="58" height="74" rx="5"/>
+      </g>
+      <g stroke="#64748b" stroke-width="3" stroke-linecap="round">
+        <line x1="16" y1="20" x2="52" y2="20"/>
+        <line x1="16" y1="32" x2="56" y2="32"/>
+        <line x1="16" y1="44" x2="46" y2="44"/>
+        <line x1="16" y1="56" x2="54" y2="56"/>
+      </g>
+      <text x="92" y="34" font-size="20" font-weight="600" fill="#e2e8f0">One model call per document · a ledger · rules in code</text>
+      <text x="92" y="62" font-size="16" fill="#94a3b8">No model writes the answer.</text>
+      <text x="92" y="84" font-size="16" fill="#94a3b8">Regrade every saved result yourself: node tools/check.js</text>
+    </g>
+    <!-- score cards: set seed-5-600, docs/RESULTS.md and README.md -->
+    <g transform="translate(744 58)">
+      <rect width="472" height="88" rx="12" fill="#18223a" stroke="#33415c"/>
+      <text x="24" y="38" font-size="19" font-weight="600" fill="#e2e8f0">Whole pile in one conversation</text>
+      <text x="24" y="64" font-size="15" fill="#94a3b8">arm A · same free model</text>
+      <text x="448" y="52" font-size="42" font-weight="700" fill="#f87171" text-anchor="end">32.79</text>
+      <text x="448" y="76" font-size="14" font-weight="600" letter-spacing="2" fill="#f87171" text-anchor="end">FAIL</text>
+    </g>
+    <g transform="translate(744 160)">
+      <rect width="472" height="88" rx="12" fill="#18223a" stroke="#2f6b4a"/>
+      <text x="24" y="38" font-size="19" font-weight="600" fill="#e2e8f0">One form per document, rules in code</text>
+      <text x="24" y="64" font-size="15" fill="#94a3b8">arm D · same free model</text>
+      <text x="448" y="52" font-size="42" font-weight="700" fill="#4ade80" text-anchor="end">100</text>
+      <text x="448" y="76" font-size="14" font-weight="600" letter-spacing="2" fill="#4ade80" text-anchor="end">PASS</text>
+    </g>
+    <g transform="translate(744 262)">
+      <rect width="472" height="88" rx="12" fill="#18223a" stroke="#2f6b4a"/>
+      <text x="24" y="38" font-size="19" font-weight="600" fill="#e2e8f0">No model at all</text>
+      <text x="24" y="64" font-size="15" fill="#94a3b8">a program fills the forms, same rules</text>
+      <text x="448" y="52" font-size="42" font-weight="700" fill="#4ade80" text-anchor="end">100</text>
+      <text x="448" y="76" font-size="14" font-weight="600" letter-spacing="2" fill="#4ade80" text-anchor="end">PASS</text>
+    </g>
+    <text x="1216" y="384" font-size="14" fill="#7c8aa5" text-anchor="end">Scores on set seed-5-600 (600 documents). Beat it on messier documents.</text>
+  </g>
+  </g>
+  <text x="72" y="584" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#f5b041">github.com/phemonenon-sys/pilebench</text>
+  <text x="1216" y="584" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8" text-anchor="end">Apache-2.0 · no dependencies · check runs offline</text>
+</svg>

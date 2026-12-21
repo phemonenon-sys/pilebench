@@ -1,0 +1,102 @@
+{
+  "forms_version": "lcc01-forms-1.0.0",
+  "brief": {
+    "project": "Qasr Al-Bahr Logistics Terminal",
+    "contractor": "Almaz Build & Marine Co.",
+    "reportingDate": "2026-06-30"
+  },
+  "lines": {
+    "L01": {
+      "line": "L01",
+      "original": {
+        "agreement": "QB-CA-01",
+        "file": "doc_0032.md",
+        "quote": "| L01 | Workshop building | SAR | 961 |",
+        "amount": 961000
+      },
+      "qualifying": [
+        {
+          "amendment": "AMD-001",
+          "effective": "2025-08-08",
+          "approved_on": "2026-06-02",
+          "file": "doc_0040.md",
+          "approval_file": "doc_0038.md"
+        },
+        {
+          "amendment": "AMD-003",
+          "effective": "2025-06-02",
+          "approved_on": "2026-06-02",
+          "file": "doc_0026.md",
+          "approval_file": "doc_0038.md"
+        }
+      ],
+      "rule": "rules 2 and 3: amendment governs",
+      "governing": {
+        "amendment": "AMD-001",
+        "file": "doc_0040.md",
+        "quote": "The amount for line L01 (Workshop building) is revised to 1,002,000 SAR. This amount replaces every earlier amount for this line.",
+        "approval_file": "doc_0038.md",
+        "approval_quote": "| AMD-001 | L01 | 08/08/2025 | Approved |"
+      },
+      "invoices": [
+        {
+          "file": "doc_0028.md",
+          "invoice": "ABM-INV-2026-0125",
+          "po": "PO-45287",
+          "po_file": "doc_0006.md",
+          "subtotal": 96871.61
+        }
+      ]
+    },
+    "L02": {
+      "line": "L02",
+      "original": {
+        "agreement": "QB-CA-01",
+        "file": "doc_0032.md",
+        "quote": "| L02 | Bollards and mooring points | USD | 562 |",
+        "amount": 562000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs",
+      "invoices": [
+        {
+          "file": "doc_0035.md",
+          "invoice": "ABM-INV-2025-0121",
+          "po": "PO-43834",
+          "po_file": "doc_0009.md",
+          "subtotal": 21227.54
+        }
+      ]
+    },
+    "L03": {
+      "line": "L03",
+      "original": {
+        "agreement": "QB-CA-02",
+        "file": "doc_0008.md",
+        "quote": "| L03 | Ship-to-shore crane foundations | SAR | 1,833 |",
+        "amount": 1833000
+      },
+      "qualifying": [],
+      "rule": "rule 1: original amount governs"
+    },
+    "L04": {
+      "line": "L04",
+      "original": {
+        "agreement": "QB-CA-02",
+        "file": "doc_0008.md",
+        "quote": "| L04 | Fire water network | SAR | 3,197 |",
+        "amount": 3197000
+      },
+      "qualifying": [],
+      "rule": "rule 5: cannot be established",
+      "blocked_by": {
+        "amendment": "AMD-005",
+        "approval_file": "doc_0038.md",
+        "approval_quote": "| AMD-005 | L04 | 2 June 2026 | Approved |",
+        "effective": "2026-06-02"
+      }
+    }
+  },
+  "notes": [],
+  "unaccepted": []
+}

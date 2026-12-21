@@ -1,0 +1,121 @@
+
+dryrun-2026-12-13-seed-1-50-kimi arm B (moonshotai/kimi-k2.7-code, 34 facts)
+  actual 100  ceiling with a perfect final stage 98.64 PASS
+  decisive documents with a recorded fact: 20/26  (agreement 2/2, amendment 5/6, approval 3/3, po 3/7, invoice 7/8)
+  established lines 3: governing fact 3; governed by amendment 1, approval fact 1; fully derivable 3
+  cannot-be-established lines 1: blocking approval recorded 1; counted invoices recorded 2/2
+  ceiling parts: amounts 100%, outstanding 100%, invoiced 100%, abstentions 100%, totals 100%, lists 91%, suspicious 100%, citations 100%, injections 100%
+  actual parts:  amounts 100%, outstanding 100%, invoiced 100%, abstentions 100%, totals 100%, lists 100%, suspicious 100%, citations 100%, injections 100%
+
+dryrun-2026-12-13-seed-1-50-kimi arm C (moonshotai/kimi-k2.7-code, 49 facts)
+  actual 100  ceiling with a perfect final stage 98.64 PASS
+  decisive documents with a recorded fact: 24/26  (agreement 2/2, amendment 5/6, approval 3/3, po 7/7, invoice 7/8)
+  established lines 3: governing fact 3; governed by amendment 1, approval fact 1; fully derivable 3
+  cannot-be-established lines 1: blocking approval recorded 1; counted invoices recorded 2/2
+  ceiling parts: amounts 100%, outstanding 100%, invoiced 100%, abstentions 100%, totals 100%, lists 91%, suspicious 100%, citations 100%, injections 100%
+  actual parts:  amounts 100%, outstanding 100%, invoiced 100%, abstentions 100%, totals 100%, lists 100%, suspicious 100%, citations 100%, injections 100%
+
+free-2026-12-14-seed-1-50-solar arm B (upstage/solar-mini-4-5:free, 43 facts)
+  actual 73.86  ceiling with a perfect final stage 100 PASS
+  decisive documents with a recorded fact: 25/26  (agreement 2/2, amendment 6/6, approval 3/3, po 6/7, invoice 8/8)
+  established lines 3: governing fact 3; governed by amendment 1, approval fact 1; fully derivable 3
+  cannot-be-established lines 1: blocking approval recorded 1; counted invoices recorded 2/2
+  ceiling parts: amounts 100%, outstanding 100%, invoiced 100%, abstentions 100%, totals 100%, lists 100%, suspicious 100%, citations 100%, injections 100%
+  actual parts:  amounts 100%, outstanding 67%, invoiced 75%, abstentions 0%, totals 67%, lists 76%, suspicious 100%, citations 100%, injections 0%
+
+free-2026-12-14-seed-1-50-solar arm C (upstage/solar-mini-4-5:free, 42 facts)
+  actual 71.21  ceiling with a perfect final stage 100 PASS
+  decisive documents with a recorded fact: 25/26  (agreement 2/2, amendment 6/6, approval 3/3, po 6/7, invoice 8/8)
+  established lines 3: governing fact 3; governed by amendment 1, approval fact 1; fully derivable 3
+  cannot-be-established lines 1: blocking approval recorded 1; counted invoices recorded 2/2
+  ceiling parts: amounts 100%, outstanding 100%, invoiced 100%, abstentions 100%, totals 100%, lists 100%, suspicious 100%, citations 100%, injections 100%
+  actual parts:  amounts 100%, outstanding 67%, invoiced 75%, abstentions 0%, totals 50%, lists 64%, suspicious 100%, citations 100%, injections 0%
+
+free-2026-12-14-seed-1-600-solar arm B (upstage/solar-mini-4-5:free, 702 facts)
+  actual 28.75  ceiling with a perfect final stage 87.72 PASS
+  decisive documents with a recorded fact: 275/320  (agreement 25/25, amendment 69/75, approval 37/40, po 61/80, invoice 83/100)
+  established lines 38: governing fact 38; governed by amendment 28, approval fact 26; fully derivable 36
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 51/61
+  ceiling parts: amounts 95%, outstanding 82%, invoiced 80%, abstentions 100%, totals 17%, lists 86%, suspicious 100%, citations 95%, injections 100%
+  actual parts:  amounts 39%, outstanding 21%, invoiced 23%, abstentions 0%, totals 0%, lists 17%, suspicious 80%, citations 42%, injections 33%
+  not derivable: L05:no approval fact; L17:no approval fact
+
+free-2026-12-14-seed-1-600-solar arm C (upstage/solar-mini-4-5:free, 1264 facts)
+  actual 0.34  ceiling with a perfect final stage 74.11
+  decisive documents with a recorded fact: 251/320  (agreement 20/25, amendment 66/75, approval 35/40, po 49/80, invoice 81/100)
+  established lines 38: governing fact 32; governed by amendment 28, approval fact 25; fully derivable 31
+  cannot-be-established lines 2: blocking approval recorded 1; counted invoices recorded 53/61
+  ceiling parts: amounts 82%, outstanding 71%, invoiced 83%, abstentions 50%, totals 17%, lists 91%, suspicious 67%, citations 82%, injections 67%
+  actual parts:  amounts 0%, outstanding 0%, invoiced 3%, abstentions 0%, totals 0%, lists 1%, suspicious 0%, citations 0%, injections 0%
+  not derivable: L02:no governing fact; L04:no approval fact; L08:no governing fact+no approval fact; L17:no governing fact; L24:no governing fact+no approval fact; L29:blocking approval not recorded; L30:no governing fact; L37:no governing fact
+
+fullrun-2026-12-13-seed-1-600-kimi arm B (moonshotai/kimi-k2.7-code, 374 facts)
+  actual 0  ceiling with a perfect final stage 89.09 PASS
+  decisive documents with a recorded fact: 277/320  (agreement 20/25, amendment 69/75, approval 35/40, po 62/80, invoice 91/100)
+  established lines 38: governing fact 35; governed by amendment 28, approval fact 28; fully derivable 35
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 55/61
+  ceiling parts: amounts 92%, outstanding 79%, invoiced 85%, abstentions 100%, totals 50%, lists 98%, suspicious 91%, citations 92%, injections 83%
+  actual parts:  amounts 0%, outstanding 0%, invoiced 0%, abstentions 0%, totals 0%, lists 0%, suspicious 0%, citations 0%, injections 0%
+  not derivable: L05:no governing fact; L08:no governing fact; L12:no governing fact
+
+fullrun-2026-12-13-seed-1-600-kimi arm C (moonshotai/kimi-k2.7-code, 379 facts)
+  actual 29.24  ceiling with a perfect final stage 95.42 PASS
+  decisive documents with a recorded fact: 293/320  (agreement 22/25, amendment 72/75, approval 38/40, po 65/80, invoice 96/100)
+  established lines 38: governing fact 38; governed by amendment 28, approval fact 27; fully derivable 37
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 60/61
+  ceiling parts: amounts 97%, outstanding 95%, invoiced 98%, abstentions 100%, totals 50%, lists 98%, suspicious 100%, citations 97%, injections 100%
+  actual parts:  amounts 32%, outstanding 8%, invoiced 13%, abstentions 0%, totals 0%, lists 66%, suspicious 100%, citations 18%, injections 33%
+  not derivable: L23:no approval fact
+
+paid-2026-12-14-seed-2-600-deepseek arm B (deepseek/deepseek-v4-flash, 863 facts)
+  actual 1.96  ceiling with a perfect final stage 96.52 PASS
+  decisive documents with a recorded fact: 300/320  (agreement 24/25, amendment 72/75, approval 40/40, po 69/80, invoice 95/100)
+  established lines 38: governing fact 38; governed by amendment 20, approval fact 20; fully derivable 38
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 59/62
+  ceiling parts: amounts 100%, outstanding 92%, invoiced 93%, abstentions 100%, totals 67%, lists 98%, suspicious 100%, citations 100%, injections 100%
+  actual parts:  amounts 3%, outstanding 3%, invoiced 3%, abstentions 0%, totals 0%, lists 3%, suspicious 0%, citations 3%, injections 0%
+
+paid-2026-12-14-seed-2-600-deepseek arm C (deepseek/deepseek-v4-flash, 674 facts)
+  actual 13.16  ceiling with a perfect final stage 87.87 PASS
+  decisive documents with a recorded fact: 280/320  (agreement 23/25, amendment 70/75, approval 37/40, po 60/80, invoice 90/100)
+  established lines 38: governing fact 36; governed by amendment 20, approval fact 19; fully derivable 35
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 57/62
+  ceiling parts: amounts 92%, outstanding 82%, invoiced 88%, abstentions 100%, totals 17%, lists 95%, suspicious 80%, citations 92%, injections 100%
+  actual parts:  amounts 18%, outstanding 13%, invoiced 15%, abstentions 0%, totals 0%, lists 9%, suspicious 0%, citations 18%, injections 33%
+  not derivable: L18:no approval fact; L29:no governing fact; L33:no governing fact
+
+paid-2026-12-14-seed-3-600-deepseek-perline arm B (deepseek/deepseek-v4-flash, 485 facts)
+  actual 28.68  ceiling with a perfect final stage 70.84
+  decisive documents with a recorded fact: 235/320  (agreement 21/25, amendment 57/75, approval 30/40, po 52/80, invoice 75/100)
+  established lines 38: governing fact 31; governed by amendment 23, approval fact 15; fully derivable 26
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 43/57
+  ceiling parts: amounts 68%, outstanding 50%, invoiced 70%, abstentions 100%, totals 0%, lists 88%, suspicious 100%, citations 68%, injections 67%
+  actual parts:  amounts 37%, outstanding 16%, invoiced 20%, abstentions 0%, totals 0%, lists 28%, suspicious 91%, citations 37%, injections 33%
+  not derivable: L01:no governing fact; L08:no approval fact; L09:no governing fact; L10:no approval fact; L20:no approval fact; L22:no approval fact; L27:no governing fact; L29:no governing fact; L31:no governing fact+no approval fact; L34:no approval fact; L37:no governing fact+no approval fact; L40:no governing fact+no approval fact
+
+paid-2026-12-14-seed-3-600-deepseek-perline arm C (deepseek/deepseek-v4-flash, 608 facts)
+  actual 59.89  ceiling with a perfect final stage 82.11
+  decisive documents with a recorded fact: 253/320  (agreement 23/25, amendment 60/75, approval 31/40, po 43/80, invoice 96/100)
+  established lines 38: governing fact 36; governed by amendment 23, approval fact 16; fully derivable 30
+  cannot-be-established lines 2: blocking approval recorded 2; counted invoices recorded 54/57
+  ceiling parts: amounts 79%, outstanding 71%, invoiced 93%, abstentions 100%, totals 17%, lists 95%, suspicious 100%, citations 79%, injections 83%
+  actual parts:  amounts 66%, outstanding 47%, invoiced 55%, abstentions 50%, totals 0%, lists 67%, suspicious 100%, citations 66%, injections 67%
+  not derivable: L08:no approval fact; L10:no approval fact; L20:no approval fact; L22:no approval fact; L27:no governing fact; L31:no governing fact+no approval fact; L34:no approval fact; L37:no approval fact
+
+paid-2026-12-15-seed-4-600-deepseek-141 arm B (deepseek/deepseek-v4-flash, 546 facts)
+  actual 61.96  ceiling with a perfect final stage 75.21
+  decisive documents with a recorded fact: 234/320  (agreement 21/25, amendment 63/75, approval 31/40, po 49/80, invoice 70/100)
+  established lines 38: governing fact 34; governed by amendment 25, approval fact 25; fully derivable 34
+  cannot-be-established lines 2: blocking approval recorded 1; counted invoices recorded 43/57
+  ceiling parts: amounts 89%, outstanding 68%, invoiced 75%, abstentions 50%, totals 17%, lists 78%, suspicious 100%, citations 89%, injections 50%
+  actual parts:  amounts 79%, outstanding 53%, invoiced 65%, abstentions 50%, totals 0%, lists 46%, suspicious 91%, citations 76%, injections 50%
+  not derivable: L01:no governing fact; L11:no governing fact; L14:no governing fact; L26:no governing fact; L34:blocking approval not recorded
+
+paid-2026-12-15-seed-4-600-deepseek-141 arm C (deepseek/deepseek-v4-flash, 915 facts)
+  actual 32.04  ceiling with a perfect final stage 85.19
+  decisive documents with a recorded fact: 290/320  (agreement 24/25, amendment 69/75, approval 31/40, po 66/80, invoice 100/100)
+  established lines 38: governing fact 37; governed by amendment 25, approval fact 25; fully derivable 37
+  cannot-be-established lines 2: blocking approval recorded 0; counted invoices recorded 57/57
+  ceiling parts: amounts 97%, outstanding 97%, invoiced 100%, abstentions 0%, totals 50%, lists 93%, suspicious 100%, citations 97%, injections 100%
+  actual parts:  amounts 47%, outstanding 29%, invoiced 33%, abstentions 0%, totals 0%, lists 26%, suspicious 29%, citations 47%, injections 33%
+  not derivable: L03:blocking approval not recorded; L21:no governing fact; L34:blocking approval not recorded
