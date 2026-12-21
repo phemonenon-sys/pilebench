@@ -104,7 +104,7 @@ half of the set and writes one answer file. The grader scores that file against 
 and looks up each quote in the public documents.
 
 ```mermaid
-flowchart LR
+flowchart TD
   seed(["Seed number and<br/>number of documents"]) --> gen["generate.js"]
   gen --> pub["public/<br/>brief + 600 documents"]
   gen --> hid["hidden/<br/>answer key"]
@@ -120,7 +120,7 @@ flowchart LR
 A program checks the form, keeps the ledger and computes the answer. No model writes the answer.
 
 ```mermaid
-flowchart LR
+flowchart TD
   docs[("600 documents")] --> one["The model reads ONE document<br/>and fills in a fixed form"]
   one --> check{"A program looks up<br/>every copied value<br/>in the document"}
   check -- "refused: back to the model<br/>with the reasons (at most 3 calls)" --> one
